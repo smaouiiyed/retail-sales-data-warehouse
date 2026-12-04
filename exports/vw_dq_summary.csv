@@ -1,0 +1,17 @@
+run_id,source_file,rows_read,rows_loaded,rows_rejected,status,rule,issues
+1,customers.csv,1515,1500,15,SUCCESS,,0
+2,products.csv,120,120,0,SUCCESS,,0
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,duplicate_line,297
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,future_date,44
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,invalid_date,44
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,invalid_quantity,118
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,missing_customer_id,149
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,unknown_customer,74
+3,sales_2024_q1.csv,15167,14299,868,SUCCESS,unknown_product,142
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,duplicate_line,329
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,future_date,49
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,invalid_date,49
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,invalid_quantity,126
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,missing_customer_id,165
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,unknown_customer,82
+4,sales_2024_q2.csv,16792,15828,964,SUCCESS,unknown_product,164

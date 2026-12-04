@@ -1,0 +1,1516 @@
+Customer_ID,Customer_Name,Email,Country,Signup_Date,Segment
+C00001,Customer 1,Customer1@Example.com,Austria,08.09.2023,Consumer
+C00002,Customer 2,Customer2@Example.com,FR,22.07.2022,Corporate
+C00003,Customer 3,Customer3@Example.com,Germany,2024-01-05,Consumer
+C00004,Customer 4,Customer4@Example.com,Germany,18.08.2022,Corporate
+C00005,Customer 5,Customer5@Example.com,Austria,03.11.2022,Corporate
+C00006,Customer 6,Customer6@Example.com,DE,2022-05-25,Consumer
+C00007,Customer 7,Customer7@Example.com,NL,12.01.2024,Consumer
+C00008,Customer 8,Customer8@Example.com,DE,2023-03-24,Consumer
+C00009,Customer 9,Customer9@Example.com,Germany,2023-03-17,Consumer
+C00010,Customer 10,Customer10@Example.com,Frankreich,2022-05-20,Corporate
+C00011,Customer 11,Customer11@Example.com,Switzerland,2023-03-03,Small Business
+C00012,Customer 12,Customer12@Example.com,Germany,02.04.2023,Consumer
+C00013,Customer 13,Customer13@Example.com,Deutschland,2022-07-23,Small Business
+C00014,Customer 14,Customer14@Example.com,Germany,2022-12-08,Corporate
+C00015,Customer 15,Customer15@Example.com,DE,2023-05-21,Consumer
+C00016,Customer 16,Customer16@Example.com,NL,29.12.2022,Consumer
+C00017,Customer 17,Customer17@Example.com,France,25.03.2022,Small Business
+C00018,Customer 18,Customer18@Example.com,Niederlande,31.01.2024,Consumer
+C00019,Customer 19,Customer19@Example.com,Niederlande,09.08.2022,Corporate
+C00020,Customer 20,Customer20@Example.com,Deutschland,2024-03-06,Consumer
+C00021,Customer 21,Customer21@Example.com,germany ,22.05.2024,Consumer
+C00022,Customer 22,Customer22@Example.com,CH,2023-05-08,Consumer
+C00023,Customer 23,Customer23@Example.com,Germany,10.01.2023,Consumer
+C00024,Customer 24,Customer24@Example.com,Frankreich,21.01.2023,Corporate
+C00025,Customer 25,Customer25@Example.com,germany ,24.03.2024,Consumer
+C00026,Customer 26,Customer26@Example.com,NL,2024-03-29,Small Business
+C00027,Customer 27,Customer27@Example.com,germany ,2024-02-02,Corporate
+C00028,Customer 28,Customer28@Example.com,Schweiz,13.01.2022,Consumer
+C00029,Customer 29,Customer29@Example.com,Deutschland,2024-03-29,Small Business
+C00030,Customer 30,Customer30@Example.com,Deutschland,08.11.2022,Small Business
+C00031,Customer 31,Customer31@Example.com,germany ,01.07.2022,Small Business
+C00032,Customer 32,Customer32@Example.com,Schweiz,15.04.2023,Small Business
+C00033,Customer 33,Customer33@Example.com,DE,05.10.2023,Consumer
+C00034,Customer 34,Customer34@Example.com,NL,22.01.2023,Corporate
+C00035,Customer 35,Customer35@Example.com,CH,02.05.2022,Consumer
+C00036,Customer 36,Customer36@Example.com,DE,2022-10-27,Small Business
+C00037,Customer 37,Customer37@Example.com,France,2023-06-18,Consumer
+C00038,Customer 38,Customer38@Example.com,AT,2023-03-08,Consumer
+C00039,Customer 39,Customer39@Example.com,Austria,06.01.2023,Consumer
+C00040,Customer 40,Customer40@Example.com,Switzerland,25.02.2022,Consumer
+C00041,Customer 41,Customer41@Example.com,Netherlands,17.09.2023,Small Business
+C00042,Customer 42,,DE,2023-04-16,Consumer
+C00043,Customer 43,Customer43@Example.com,DE,2024-05-04,Consumer
+C00044,Customer 44,,Germany,2022-02-05,Consumer
+C00045,Customer 45,Customer45@Example.com,Niederlande,11.02.2024,Corporate
+C00046,Customer 46,Customer46@Example.com,Germany,16.08.2023,Small Business
+C00047,Customer 47,Customer47@Example.com,Niederlande,21.03.2024,Consumer
+C00048,Customer 48,Customer48@Example.com,Germany,2022-11-01,Consumer
+C00049,Customer 49,Customer49@Example.com,France,28.01.2023,Small Business
+C00050,Customer 50,Customer50@Example.com,Germany,22.11.2023,Corporate
+C00051,Customer 51,Customer51@Example.com,germany ,13.02.2023,Small Business
+C00052,Customer 52,Customer52@Example.com,Germany,2024-01-12,Small Business
+C00053,Customer 53,Customer53@Example.com,Germany,2022-11-09,Consumer
+C00054,Customer 54,Customer54@Example.com,Niederlande,13.07.2022,Consumer
+C00055,Customer 55,Customer55@Example.com,Austria,2023-06-20,Corporate
+C00056,Customer 56,Customer56@Example.com,Frankreich,01.05.2022,Consumer
+C00057,Customer 57,Customer57@Example.com,germany ,2023-10-02,Consumer
+C00058,Customer 58,Customer58@Example.com,Schweiz,16.02.2023,Consumer
+C00059,Customer 59,Customer59@Example.com,Switzerland,2024-03-24,Consumer
+C00060,Customer 60,Customer60@Example.com,NL,28.04.2022,Small Business
+C00061,Customer 61,Customer61@Example.com,AT,2024-02-09,Consumer
+C00062,Customer 62,Customer62@Example.com,CH,2024-03-06,Corporate
+C00063,Customer 63,Customer63@Example.com,France,05.02.2024,Consumer
+C00064,Customer 64,Customer64@Example.com,CH,27.02.2022,Consumer
+C00065,Customer 65,Customer65@Example.com,Switzerland,29.07.2023,Corporate
+C00066,Customer 66,Customer66@Example.com,Austria,2022-06-15,Small Business
+C00067,Customer 67,Customer67@Example.com,FR,21.03.2022,Consumer
+C00068,Customer 68,Customer68@Example.com,Switzerland,01.08.2023,Consumer
+C00069,Customer 69,Customer69@Example.com,Deutschland,2022-11-03,Consumer
+C00070,Customer 70,Customer70@Example.com,Germany,30.01.2024,Consumer
+C00071,Customer 71,Customer71@Example.com,France,16.08.2022,Corporate
+C00072,Customer 72,Customer72@Example.com,NL,2022-05-05,Small Business
+C00073,Customer 73,Customer73@Example.com,Netherlands,2022-08-19,Consumer
+C00074,Customer 74,Customer74@Example.com,Germany,08.06.2024,Corporate
+C00075,Customer 75,Customer75@Example.com,germany ,13.02.2023,Consumer
+C00076,Customer 76,Customer76@Example.com,DE,2023-11-24,Consumer
+C00077,Customer 77,Customer77@Example.com,Switzerland,2022-08-12,Small Business
+C00078,Customer 78,Customer78@Example.com,NL,14.06.2024,Consumer
+C00079,Customer 79,Customer79@Example.com,germany ,2023-01-18,Consumer
+C00080,Customer 80,Customer80@Example.com,Frankreich,21.04.2022,Corporate
+C00081,Customer 81,Customer81@Example.com,germany ,23.08.2022,Corporate
+C00082,Customer 82,Customer82@Example.com,Deutschland,10.04.2023,Small Business
+C00083,Customer 83,Customer83@Example.com,Germany,2022-08-16,Small Business
+C00084,Customer 84,Customer84@Example.com,germany ,31.05.2024,Consumer
+C00085,Customer 85,Customer85@Example.com,germany ,06.05.2023,Consumer
+C00086,Customer 86,Customer86@Example.com,DE,11.10.2022,Small Business
+C00087,Customer 87,Customer87@Example.com,Switzerland,13.12.2023,Small Business
+C00088,Customer 88,Customer88@Example.com,Austria,29.09.2023,Consumer
+C00089,Customer 89,Customer89@Example.com,Switzerland,2023-12-07,Consumer
+C00090,Customer 90,Customer90@Example.com,NL,21.06.2023,Consumer
+C00091,Customer 91,Customer91@Example.com,NL,10.12.2022,Small Business
+C00092,Customer 92,Customer92@Example.com,Schweiz,11.09.2022,Consumer
+C00093,Customer 93,Customer93@Example.com,Germany,03.01.2022,Corporate
+C00094,Customer 94,Customer94@Example.com,Germany,2022-10-29,Consumer
+C00095,Customer 95,Customer95@Example.com,Switzerland,2023-12-20,Consumer
+C00096,Customer 96,Customer96@Example.com,Schweiz,26.02.2023,Consumer
+C00097,Customer 97,Customer97@Example.com,Germany,29.12.2022,Consumer
+C00098,Customer 98,Customer98@Example.com,Österreich,2022-02-05,Consumer
+C00099,Customer 99,Customer99@Example.com,Germany,2022-01-11,Consumer
+C00100,Customer 100,Customer100@Example.com,Switzerland,28.06.2022,Small Business
+C00101,Customer 101,Customer101@Example.com,Deutschland,14.01.2024,Corporate
+C00102,Customer 102,Customer102@Example.com,Germany,2023-09-03,Corporate
+C00103,Customer 103,Customer103@Example.com,germany ,2023-01-17,Consumer
+C00104,Customer 104,Customer104@Example.com,Frankreich,30.03.2023,Corporate
+C00105,Customer 105,Customer105@Example.com,Germany,10.11.2023,Small Business
+C00106,Customer 106,Customer106@Example.com,Germany,2022-12-17,Corporate
+C00107,Customer 107,Customer107@Example.com,Deutschland,2022-12-08,Consumer
+C00108,Customer 108,Customer108@Example.com,germany ,21.09.2022,Consumer
+C00109,Customer 109,Customer109@Example.com,Deutschland,10.08.2022,Consumer
+C00110,Customer 110,Customer110@Example.com,germany ,2024-03-11,Corporate
+C00111,Customer 111,Customer111@Example.com,Germany,21.07.2022,Consumer
+C00112,Customer 112,Customer112@Example.com,germany ,2023-03-22,Consumer
+C00113,Customer 113,Customer113@Example.com,Schweiz,2023-09-02,Consumer
+C00114,Customer 114,Customer114@Example.com,Germany,07.05.2023,Consumer
+C00115,Customer 115,Customer115@Example.com,CH,20.06.2023,Corporate
+C00116,Customer 116,Customer116@Example.com,Germany,2022-02-26,Corporate
+C00117,Customer 117,Customer117@Example.com,germany ,2022-09-20,Consumer
+C00118,Customer 118,Customer118@Example.com,NL,2023-07-22,Consumer
+C00119,Customer 119,Customer119@Example.com,Deutschland,2023-07-31,Consumer
+C00120,Customer 120,Customer120@Example.com,Deutschland,2023-10-01,Consumer
+C00121,Customer 121,Customer121@Example.com,Netherlands,11.09.2022,Corporate
+C00122,Customer 122,Customer122@Example.com,Deutschland,2023-11-22,Consumer
+C00123,Customer 123,Customer123@Example.com,Deutschland,2022-12-12,Consumer
+C00124,Customer 124,Customer124@Example.com,Deutschland,03.05.2022,Consumer
+C00125,Customer 125,Customer125@Example.com,germany ,2022-12-27,Consumer
+C00126,Customer 126,Customer126@Example.com,Deutschland,2022-01-14,Consumer
+C00127,Customer 127,Customer127@Example.com,Österreich,2022-05-13,Consumer
+C00128,Customer 128,Customer128@Example.com,Netherlands,2024-01-06,Consumer
+C00129,Customer 129,Customer129@Example.com,Austria,03.06.2024,Small Business
+C00130,Customer 130,Customer130@Example.com,FR,2022-07-12,Consumer
+C00131,Customer 131,Customer131@Example.com,Frankreich,05.09.2023,Corporate
+C00132,Customer 132,Customer132@Example.com,Österreich,2023-07-05,Corporate
+C00133,Customer 133,,Deutschland,10.12.2022,Corporate
+C00134,Customer 134,Customer134@Example.com,germany ,14.10.2023,Consumer
+C00135,Customer 135,Customer135@Example.com,Deutschland,2023-01-12,Consumer
+C00136,Customer 136,Customer136@Example.com,NL,2022-10-01,Corporate
+C00137,Customer 137,,FR,2022-06-17,Consumer
+C00138,Customer 138,Customer138@Example.com,germany ,2023-12-10,Consumer
+C00139,Customer 139,Customer139@Example.com,Germany,15.11.2023,Consumer
+C00140,Customer 140,Customer140@Example.com,FR,25.09.2023,Consumer
+C00141,Customer 141,Customer141@Example.com,DE,16.05.2022,Corporate
+C00142,Customer 142,Customer142@Example.com,AT,04.09.2022,Consumer
+C00143,Customer 143,Customer143@Example.com,France,2024-04-09,Corporate
+C00144,Customer 144,Customer144@Example.com,Germany,2023-07-27,Consumer
+C00145,Customer 145,Customer145@Example.com,DE,21.10.2022,Corporate
+C00146,Customer 146,Customer146@Example.com,Deutschland,04.07.2022,Consumer
+C00147,Customer 147,Customer147@Example.com,germany ,2023-06-25,Consumer
+C00148,Customer 148,Customer148@Example.com,DE,17.07.2022,Consumer
+C00149,Customer 149,Customer149@Example.com,CH,12.03.2024,Consumer
+C00150,Customer 150,Customer150@Example.com,DE,2023-05-31,Consumer
+C00151,Customer 151,Customer151@Example.com,Frankreich,2022-11-10,Small Business
+C00152,Customer 152,Customer152@Example.com,Germany,2024-02-18,Corporate
+C00153,Customer 153,Customer153@Example.com,Deutschland,2022-12-11,Consumer
+C00154,Customer 154,Customer154@Example.com,NL,27.02.2023,Consumer
+C00155,Customer 155,Customer155@Example.com,DE,2022-06-10,Consumer
+C00156,Customer 156,Customer156@Example.com,AT,08.05.2024,Corporate
+C00157,Customer 157,Customer157@Example.com,Deutschland,06.03.2022,Consumer
+C00158,Customer 158,Customer158@Example.com,DE,2022-06-28,Small Business
+C00159,Customer 159,Customer159@Example.com,Deutschland,14.01.2024,Consumer
+C00160,Customer 160,Customer160@Example.com,Germany,29.12.2022,Consumer
+C00161,Customer 161,Customer161@Example.com,Germany,17.01.2024,Consumer
+C00162,Customer 162,Customer162@Example.com,germany ,02.04.2022,Consumer
+C00163,Customer 163,Customer163@Example.com,Deutschland,2023-09-22,Consumer
+C00164,Customer 164,Customer164@Example.com,Deutschland,2024-04-09,Corporate
+C00165,Customer 165,Customer165@Example.com,Germany,2023-09-19,Corporate
+C00166,Customer 166,Customer166@Example.com,germany ,2024-06-02,Corporate
+C00167,Customer 167,Customer167@Example.com,Deutschland,11.03.2023,Corporate
+C00168,Customer 168,Customer168@Example.com,DE,2023-02-15,Consumer
+C00169,Customer 169,Customer169@Example.com,Germany,2024-02-11,Consumer
+C00170,Customer 170,Customer170@Example.com,Deutschland,23.02.2023,Consumer
+C00171,Customer 171,Customer171@Example.com,Schweiz,2023-11-27,Consumer
+C00172,Customer 172,Customer172@Example.com,France,11.11.2023,Corporate
+C00173,Customer 173,Customer173@Example.com,Deutschland,2023-02-07,Small Business
+C00174,Customer 174,Customer174@Example.com,Germany,2023-06-27,Consumer
+C00175,Customer 175,Customer175@Example.com,NL,26.06.2022,Consumer
+C00176,Customer 176,Customer176@Example.com,Deutschland,26.03.2024,Consumer
+C00177,Customer 177,Customer177@Example.com,Niederlande,12.11.2022,Consumer
+C00178,Customer 178,Customer178@Example.com,Germany,2023-05-27,Small Business
+C00179,Customer 179,Customer179@Example.com,Germany,07.04.2024,Small Business
+C00180,Customer 180,Customer180@Example.com,NL,2023-12-06,Small Business
+C00181,Customer 181,Customer181@Example.com,Niederlande,2023-08-29,Consumer
+C00182,Customer 182,Customer182@Example.com,Schweiz,2023-01-01,Consumer
+C00183,Customer 183,Customer183@Example.com,germany ,2023-10-25,Consumer
+C00184,Customer 184,Customer184@Example.com,Austria,2023-11-10,Consumer
+C00185,Customer 185,Customer185@Example.com,Germany,2023-01-25,Consumer
+C00186,Customer 186,Customer186@Example.com,AT,03.12.2022,Corporate
+C00187,Customer 187,Customer187@Example.com,Schweiz,2022-10-03,Consumer
+C00188,Customer 188,Customer188@Example.com,Deutschland,31.01.2022,Corporate
+C00189,Customer 189,Customer189@Example.com,DE,2023-11-19,Small Business
+C00190,Customer 190,Customer190@Example.com,Deutschland,14.03.2022,Small Business
+C00191,Customer 191,Customer191@Example.com,Deutschland,10.02.2023,Consumer
+C00192,Customer 192,Customer192@Example.com,Germany,05.05.2024,Consumer
+C00193,Customer 193,Customer193@Example.com,Germany,2024-04-21,Consumer
+C00194,Customer 194,Customer194@Example.com,Deutschland,11.05.2023,Consumer
+C00195,Customer 195,Customer195@Example.com,Niederlande,2024-05-29,Consumer
+C00196,Customer 196,Customer196@Example.com,germany ,2023-09-30,Corporate
+C00197,Customer 197,,germany ,2024-02-25,Consumer
+C00198,Customer 198,Customer198@Example.com,Germany,17.07.2022,Consumer
+C00199,Customer 199,Customer199@Example.com,NL,2023-01-21,Corporate
+C00200,Customer 200,Customer200@Example.com,Österreich,2022-03-19,Consumer
+C00201,Customer 201,Customer201@Example.com,Germany,28.07.2022,Corporate
+C00202,Customer 202,Customer202@Example.com,DE,2024-01-06,Consumer
+C00203,Customer 203,Customer203@Example.com,germany ,04.12.2022,Consumer
+C00204,Customer 204,Customer204@Example.com,DE,09.12.2023,Small Business
+C00205,Customer 205,Customer205@Example.com,germany ,08.04.2024,Consumer
+C00206,Customer 206,Customer206@Example.com,Deutschland,08.10.2022,Corporate
+C00207,Customer 207,Customer207@Example.com,germany ,26.06.2023,Consumer
+C00208,Customer 208,Customer208@Example.com,Niederlande,2022-10-13,Consumer
+C00209,Customer 209,Customer209@Example.com,Niederlande,29.09.2023,Consumer
+C00210,Customer 210,Customer210@Example.com,germany ,06.04.2023,Consumer
+C00211,Customer 211,Customer211@Example.com,germany ,2022-10-15,Corporate
+C00212,Customer 212,Customer212@Example.com,DE,2023-07-16,Consumer
+C00213,Customer 213,Customer213@Example.com,Österreich,2024-06-10,Consumer
+C00214,Customer 214,Customer214@Example.com,Deutschland,2024-05-27,Consumer
+C00215,Customer 215,Customer215@Example.com,Germany,2023-10-17,Consumer
+C00216,Customer 216,Customer216@Example.com,Germany,10.12.2022,Small Business
+C00217,Customer 217,Customer217@Example.com,Niederlande,2024-05-20,Consumer
+C00218,Customer 218,Customer218@Example.com,FR,13.02.2024,Consumer
+C00219,Customer 219,Customer219@Example.com,AT,12.07.2022,Consumer
+C00220,Customer 220,Customer220@Example.com,Deutschland,28.12.2023,Consumer
+C00221,Customer 221,Customer221@Example.com,AT,2022-03-02,Small Business
+C00222,Customer 222,Customer222@Example.com,France,16.05.2024,Small Business
+C00223,Customer 223,Customer223@Example.com,DE,22.07.2023,Consumer
+C00224,Customer 224,Customer224@Example.com,Germany,2023-07-14,Consumer
+C00225,Customer 225,Customer225@Example.com,Germany,12.04.2022,Consumer
+C00226,Customer 226,Customer226@Example.com,DE,08.05.2022,Consumer
+C00227,Customer 227,Customer227@Example.com,germany ,2022-04-14,Consumer
+C00228,Customer 228,Customer228@Example.com,Deutschland,22.08.2023,Consumer
+C00229,Customer 229,Customer229@Example.com,Schweiz,2023-01-05,Consumer
+C00230,Customer 230,Customer230@Example.com,France,21.12.2022,Consumer
+C00231,Customer 231,Customer231@Example.com,Niederlande,2022-09-08,Consumer
+C00232,Customer 232,Customer232@Example.com,DE,2024-05-13,Consumer
+C00233,Customer 233,Customer233@Example.com,germany ,2022-04-03,Small Business
+C00234,Customer 234,Customer234@Example.com,DE,2023-12-31,Corporate
+C00235,Customer 235,Customer235@Example.com,germany ,18.03.2024,Consumer
+C00236,Customer 236,Customer236@Example.com,germany ,2023-04-05,Consumer
+C00237,Customer 237,Customer237@Example.com,Netherlands,11.04.2023,Corporate
+C00238,Customer 238,Customer238@Example.com,Germany,09.01.2023,Consumer
+C00239,Customer 239,Customer239@Example.com,France,2023-08-08,Small Business
+C00240,Customer 240,Customer240@Example.com,Germany,14.09.2022,Small Business
+C00241,Customer 241,Customer241@Example.com,Niederlande,2022-04-02,Consumer
+C00242,Customer 242,Customer242@Example.com,DE,2023-06-29,Consumer
+C00243,Customer 243,Customer243@Example.com,DE,2023-08-12,Small Business
+C00244,Customer 244,,Germany,11.01.2024,Consumer
+C00245,Customer 245,Customer245@Example.com,Netherlands,2022-12-27,Consumer
+C00246,Customer 246,Customer246@Example.com,CH,11.08.2023,Consumer
+C00247,Customer 247,Customer247@Example.com,DE,19.11.2022,Consumer
+C00248,Customer 248,Customer248@Example.com,Germany,13.05.2022,Small Business
+C00249,Customer 249,Customer249@Example.com,DE,10.05.2024,Corporate
+C00250,Customer 250,Customer250@Example.com,germany ,2023-02-18,Small Business
+C00251,Customer 251,Customer251@Example.com,CH,22.03.2022,Consumer
+C00252,Customer 252,Customer252@Example.com,Deutschland,06.10.2023,Corporate
+C00253,Customer 253,Customer253@Example.com,Niederlande,2024-04-04,Small Business
+C00254,Customer 254,Customer254@Example.com,Germany,2022-11-22,Corporate
+C00255,Customer 255,Customer255@Example.com,Deutschland,2023-10-29,Consumer
+C00256,Customer 256,Customer256@Example.com,Deutschland,2024-03-03,Consumer
+C00257,Customer 257,Customer257@Example.com,Deutschland,07.04.2022,Corporate
+C00258,Customer 258,Customer258@Example.com,France,2023-01-03,Small Business
+C00259,Customer 259,Customer259@Example.com,DE,29.01.2022,Small Business
+C00260,Customer 260,Customer260@Example.com,germany ,2022-04-25,Consumer
+C00261,Customer 261,Customer261@Example.com,Deutschland,14.09.2022,Small Business
+C00262,Customer 262,Customer262@Example.com,DE,2024-05-18,Consumer
+C00263,Customer 263,Customer263@Example.com,germany ,2023-03-18,Corporate
+C00264,Customer 264,Customer264@Example.com,Netherlands,03.01.2023,Consumer
+C00265,Customer 265,Customer265@Example.com,germany ,18.12.2023,Small Business
+C00266,Customer 266,Customer266@Example.com,Deutschland,05.04.2023,Consumer
+C00267,Customer 267,Customer267@Example.com,Netherlands,2022-01-04,Corporate
+C00268,Customer 268,Customer268@Example.com,germany ,17.03.2022,Small Business
+C00269,Customer 269,Customer269@Example.com,germany ,2023-08-17,Corporate
+C00270,Customer 270,Customer270@Example.com,Germany,2024-05-16,Small Business
+C00271,Customer 271,Customer271@Example.com,Switzerland,12.07.2023,Consumer
+C00272,Customer 272,Customer272@Example.com,CH,19.11.2022,Small Business
+C00273,Customer 273,Customer273@Example.com,germany ,26.01.2022,Small Business
+C00274,Customer 274,Customer274@Example.com,Niederlande,2022-09-13,Consumer
+C00275,Customer 275,,Netherlands,2022-09-30,Consumer
+C00276,Customer 276,Customer276@Example.com,Austria,12.03.2024,Consumer
+C00277,Customer 277,Customer277@Example.com,DE,2022-12-08,Corporate
+C00278,Customer 278,Customer278@Example.com,AT,25.10.2023,Small Business
+C00279,Customer 279,Customer279@Example.com,germany ,06.06.2024,Consumer
+C00280,Customer 280,Customer280@Example.com,Germany,2024-04-25,Small Business
+C00281,Customer 281,Customer281@Example.com,CH,2024-02-20,Small Business
+C00282,Customer 282,Customer282@Example.com,germany ,2023-09-29,Consumer
+C00283,Customer 283,Customer283@Example.com,Deutschland,06.07.2023,Consumer
+C00284,Customer 284,Customer284@Example.com,Schweiz,2023-09-11,Consumer
+C00285,Customer 285,Customer285@Example.com,germany ,2024-03-23,Consumer
+C00286,Customer 286,Customer286@Example.com,germany ,14.05.2022,Consumer
+C00287,Customer 287,Customer287@Example.com,AT,04.06.2022,Consumer
+C00288,Customer 288,Customer288@Example.com,Austria,15.05.2023,Small Business
+C00289,Customer 289,Customer289@Example.com,Österreich,16.08.2022,Consumer
+C00290,Customer 290,Customer290@Example.com,CH,2024-02-23,Corporate
+C00291,Customer 291,Customer291@Example.com,DE,2023-09-25,Corporate
+C00292,Customer 292,Customer292@Example.com,Germany,2023-12-30,Corporate
+C00293,Customer 293,Customer293@Example.com,Deutschland,28.05.2022,Corporate
+C00294,Customer 294,Customer294@Example.com,Germany,2022-07-22,Consumer
+C00295,Customer 295,Customer295@Example.com,Germany,15.10.2023,Consumer
+C00296,Customer 296,Customer296@Example.com,CH,2024-03-09,Consumer
+C00297,Customer 297,Customer297@Example.com,Germany,2022-12-08,Corporate
+C00298,Customer 298,Customer298@Example.com,Österreich,18.09.2023,Consumer
+C00299,Customer 299,Customer299@Example.com,Österreich,2022-01-24,Consumer
+C00300,Customer 300,Customer300@Example.com,Deutschland,2022-01-16,Corporate
+C00301,Customer 301,Customer301@Example.com,FR,2023-07-25,Consumer
+C00302,Customer 302,Customer302@Example.com,FR,2023-07-13,Consumer
+C00303,Customer 303,Customer303@Example.com,Deutschland,2022-07-05,Small Business
+C00304,Customer 304,Customer304@Example.com,germany ,04.10.2023,Consumer
+C00305,Customer 305,Customer305@Example.com,Deutschland,2022-09-13,Consumer
+C00306,Customer 306,Customer306@Example.com,germany ,2023-11-03,Corporate
+C00307,Customer 307,Customer307@Example.com,France,28.09.2023,Consumer
+C00308,Customer 308,Customer308@Example.com,Germany,04.08.2023,Consumer
+C00309,Customer 309,Customer309@Example.com,Deutschland,2024-01-01,Corporate
+C00310,Customer 310,Customer310@Example.com,Germany,2023-02-04,Consumer
+C00311,Customer 311,Customer311@Example.com,germany ,2022-07-03,Consumer
+C00312,Customer 312,Customer312@Example.com,DE,20.06.2022,Small Business
+C00313,Customer 313,Customer313@Example.com,Niederlande,28.12.2023,Small Business
+C00314,Customer 314,Customer314@Example.com,Switzerland,2022-06-18,Small Business
+C00315,Customer 315,Customer315@Example.com,Germany,19.08.2023,Consumer
+C00316,Customer 316,Customer316@Example.com,Deutschland,2022-11-01,Consumer
+C00317,Customer 317,Customer317@Example.com,Frankreich,10.02.2023,Consumer
+C00318,Customer 318,Customer318@Example.com,DE,04.06.2024,Small Business
+C00319,Customer 319,Customer319@Example.com,Germany,02.12.2023,Corporate
+C00320,Customer 320,Customer320@Example.com,Deutschland,04.04.2023,Consumer
+C00321,Customer 321,Customer321@Example.com,Deutschland,2022-05-20,Consumer
+C00322,Customer 322,Customer322@Example.com,NL,2022-10-29,Small Business
+C00323,Customer 323,Customer323@Example.com,Österreich,2023-11-22,Consumer
+C00324,Customer 324,Customer324@Example.com,Deutschland,06.04.2022,Consumer
+C00325,Customer 325,Customer325@Example.com,Netherlands,24.01.2022,Consumer
+C00326,Customer 326,Customer326@Example.com,germany ,14.05.2023,Consumer
+C00327,Customer 327,Customer327@Example.com,Deutschland,24.10.2023,Corporate
+C00328,Customer 328,Customer328@Example.com,germany ,2022-01-11,Consumer
+C00329,Customer 329,Customer329@Example.com,Germany,07.08.2022,Consumer
+C00330,Customer 330,Customer330@Example.com,DE,2023-12-20,Consumer
+C00331,Customer 331,Customer331@Example.com,Germany,27.01.2023,Corporate
+C00332,Customer 332,Customer332@Example.com,Deutschland,07.02.2024,Consumer
+C00333,Customer 333,Customer333@Example.com,germany ,03.01.2022,Consumer
+C00334,Customer 334,Customer334@Example.com,Österreich,06.09.2022,Consumer
+C00335,Customer 335,Customer335@Example.com,germany ,2022-10-26,Small Business
+C00336,Customer 336,Customer336@Example.com,AT,12.11.2023,Small Business
+C00337,Customer 337,Customer337@Example.com,Netherlands,18.11.2022,Corporate
+C00338,Customer 338,Customer338@Example.com,Frankreich,2022-11-16,Consumer
+C00339,Customer 339,Customer339@Example.com,Germany,08.07.2023,Consumer
+C00340,Customer 340,Customer340@Example.com,germany ,2024-06-10,Consumer
+C00341,Customer 341,Customer341@Example.com,Germany,17.07.2022,Consumer
+C00342,Customer 342,Customer342@Example.com,Niederlande,11.02.2023,Consumer
+C00343,Customer 343,Customer343@Example.com,Germany,2024-05-22,Consumer
+C00344,Customer 344,Customer344@Example.com,Deutschland,21.06.2022,Small Business
+C00345,Customer 345,Customer345@Example.com,DE,2022-06-25,Consumer
+C00346,Customer 346,Customer346@Example.com,Germany,26.04.2023,Small Business
+C00347,Customer 347,,FR,2023-08-06,Consumer
+C00348,Customer 348,Customer348@Example.com,Austria,2024-03-09,Small Business
+C00349,Customer 349,Customer349@Example.com,germany ,14.11.2023,Consumer
+C00350,Customer 350,Customer350@Example.com,germany ,26.08.2022,Consumer
+C00351,Customer 351,Customer351@Example.com,Germany,2023-07-20,Small Business
+C00352,Customer 352,Customer352@Example.com,Netherlands,2024-05-10,Consumer
+C00353,Customer 353,Customer353@Example.com,Deutschland,2022-03-02,Consumer
+C00354,Customer 354,Customer354@Example.com,Deutschland,2022-09-06,Consumer
+C00355,Customer 355,Customer355@Example.com,DE,21.03.2022,Consumer
+C00356,Customer 356,Customer356@Example.com,germany ,2023-07-21,Consumer
+C00357,Customer 357,Customer357@Example.com,Deutschland,2023-06-30,Consumer
+C00358,Customer 358,Customer358@Example.com,Deutschland,26.10.2022,Consumer
+C00359,Customer 359,Customer359@Example.com,Germany,2023-10-22,Consumer
+C00360,Customer 360,Customer360@Example.com,Schweiz,24.03.2023,Corporate
+C00361,Customer 361,Customer361@Example.com,CH,02.02.2023,Corporate
+C00362,Customer 362,Customer362@Example.com,Germany,26.08.2023,Consumer
+C00363,Customer 363,,Deutschland,2022-12-22,Corporate
+C00364,Customer 364,Customer364@Example.com,CH,2023-08-15,Small Business
+C00365,Customer 365,Customer365@Example.com,Germany,2023-12-14,Consumer
+C00366,Customer 366,Customer366@Example.com,Deutschland,20.02.2023,Consumer
+C00367,Customer 367,Customer367@Example.com,Österreich,2023-12-19,Corporate
+C00368,Customer 368,Customer368@Example.com,germany ,2023-10-24,Consumer
+C00369,Customer 369,Customer369@Example.com,Deutschland,16.08.2023,Consumer
+C00370,Customer 370,Customer370@Example.com,germany ,2022-08-12,Consumer
+C00371,Customer 371,,germany ,2022-09-25,Consumer
+C00372,Customer 372,Customer372@Example.com,Deutschland,29.05.2024,Small Business
+C00373,Customer 373,Customer373@Example.com,Netherlands,2024-02-03,Consumer
+C00374,Customer 374,Customer374@Example.com,Austria,2022-12-03,Corporate
+C00375,Customer 375,Customer375@Example.com,germany ,2023-09-22,Consumer
+C00376,Customer 376,,germany ,25.09.2023,Consumer
+C00377,Customer 377,Customer377@Example.com,Germany,02.02.2024,Consumer
+C00378,Customer 378,Customer378@Example.com,AT,2022-02-12,Consumer
+C00379,Customer 379,Customer379@Example.com,Schweiz,2024-01-02,Corporate
+C00380,Customer 380,Customer380@Example.com,FR,01.07.2022,Consumer
+C00381,Customer 381,Customer381@Example.com,Germany,2023-07-20,Consumer
+C00382,Customer 382,Customer382@Example.com,Deutschland,2023-02-21,Consumer
+C00383,Customer 383,Customer383@Example.com,DE,2024-03-26,Consumer
+C00384,Customer 384,Customer384@Example.com,Germany,06.12.2023,Consumer
+C00385,Customer 385,Customer385@Example.com,Germany,07.02.2024,Small Business
+C00386,Customer 386,Customer386@Example.com,Deutschland,24.05.2024,Consumer
+C00387,Customer 387,Customer387@Example.com,Netherlands,2022-11-15,Consumer
+C00388,Customer 388,Customer388@Example.com,germany ,2023-08-19,Consumer
+C00389,Customer 389,Customer389@Example.com,Germany,02.04.2024,Small Business
+C00390,Customer 390,Customer390@Example.com,Netherlands,2022-12-21,Consumer
+C00391,Customer 391,Customer391@Example.com,Deutschland,2023-11-13,Consumer
+C00392,Customer 392,,DE,2024-05-14,Consumer
+C00393,Customer 393,Customer393@Example.com,DE,25.06.2022,Small Business
+C00394,Customer 394,Customer394@Example.com,CH,30.11.2022,Small Business
+C00395,Customer 395,Customer395@Example.com,Austria,2022-04-15,Consumer
+C00396,Customer 396,Customer396@Example.com,germany ,2024-04-28,Consumer
+C00397,Customer 397,Customer397@Example.com,DE,2023-09-24,Consumer
+C00398,Customer 398,Customer398@Example.com,Deutschland,2022-11-04,Consumer
+C00399,Customer 399,,germany ,25.03.2023,Small Business
+C00400,Customer 400,Customer400@Example.com,germany ,23.09.2022,Consumer
+C00401,Customer 401,Customer401@Example.com,Deutschland,29.01.2023,Consumer
+C00402,Customer 402,Customer402@Example.com,Deutschland,04.10.2022,Small Business
+C00403,Customer 403,Customer403@Example.com,France,2024-01-19,Consumer
+C00404,Customer 404,Customer404@Example.com,germany ,18.03.2023,Consumer
+C00405,Customer 405,Customer405@Example.com,NL,2023-04-02,Corporate
+C00406,Customer 406,Customer406@Example.com,France,2022-04-13,Corporate
+C00407,Customer 407,Customer407@Example.com,NL,2022-12-19,Consumer
+C00408,Customer 408,Customer408@Example.com,Germany,12.07.2022,Consumer
+C00409,Customer 409,Customer409@Example.com,NL,2022-12-20,Small Business
+C00410,Customer 410,Customer410@Example.com,CH,20.01.2024,Small Business
+C00411,Customer 411,Customer411@Example.com,DE,09.07.2022,Small Business
+C00412,Customer 412,Customer412@Example.com,Germany,2023-02-26,Consumer
+C00413,Customer 413,Customer413@Example.com,germany ,20.01.2022,Small Business
+C00414,Customer 414,Customer414@Example.com,NL,2022-04-10,Consumer
+C00415,Customer 415,Customer415@Example.com,Germany,11.02.2024,Small Business
+C00416,Customer 416,Customer416@Example.com,DE,2023-10-04,Corporate
+C00417,Customer 417,Customer417@Example.com,Niederlande,2022-04-08,Consumer
+C00418,Customer 418,,Deutschland,25.02.2024,Consumer
+C00419,Customer 419,Customer419@Example.com,Germany,2022-12-08,Consumer
+C00420,Customer 420,Customer420@Example.com,Deutschland,20.01.2023,Consumer
+C00421,Customer 421,Customer421@Example.com,Deutschland,2023-11-15,Consumer
+C00422,Customer 422,Customer422@Example.com,Germany,2024-03-18,Small Business
+C00423,Customer 423,Customer423@Example.com,Deutschland,2023-09-05,Corporate
+C00424,Customer 424,Customer424@Example.com,NL,2024-01-05,Corporate
+C00425,Customer 425,Customer425@Example.com,NL,25.09.2023,Consumer
+C00426,Customer 426,Customer426@Example.com,germany ,2022-12-16,Corporate
+C00427,Customer 427,Customer427@Example.com,NL,2024-02-25,Corporate
+C00428,Customer 428,Customer428@Example.com,Deutschland,22.02.2023,Consumer
+C00429,Customer 429,Customer429@Example.com,Germany,2022-08-22,Small Business
+C00430,Customer 430,Customer430@Example.com,Deutschland,2022-09-01,Corporate
+C00431,Customer 431,Customer431@Example.com,FR,07.10.2022,Corporate
+C00432,Customer 432,Customer432@Example.com,germany ,03.11.2023,Consumer
+C00433,Customer 433,Customer433@Example.com,Netherlands,2022-06-08,Consumer
+C00434,Customer 434,Customer434@Example.com,Deutschland,2023-11-19,Corporate
+C00435,Customer 435,Customer435@Example.com,CH,2023-10-02,Small Business
+C00436,Customer 436,Customer436@Example.com,Frankreich,22.12.2023,Consumer
+C00437,Customer 437,Customer437@Example.com,Germany,2022-11-25,Consumer
+C00438,Customer 438,Customer438@Example.com,Deutschland,26.05.2022,Corporate
+C00439,Customer 439,Customer439@Example.com,NL,19.12.2022,Consumer
+C00440,Customer 440,Customer440@Example.com,CH,2024-03-18,Small Business
+C00441,Customer 441,Customer441@Example.com,Deutschland,20.11.2023,Small Business
+C00442,Customer 442,Customer442@Example.com,DE,09.10.2022,Consumer
+C00443,Customer 443,Customer443@Example.com,Netherlands,2023-08-18,Corporate
+C00444,Customer 444,Customer444@Example.com,Schweiz,2023-06-01,Small Business
+C00445,Customer 445,Customer445@Example.com,germany ,2023-11-07,Small Business
+C00446,Customer 446,Customer446@Example.com,Schweiz,2023-03-20,Corporate
+C00447,Customer 447,Customer447@Example.com,Österreich,2023-10-16,Corporate
+C00448,Customer 448,Customer448@Example.com,Austria,2022-06-30,Small Business
+C00449,Customer 449,Customer449@Example.com,Deutschland,26.01.2022,Small Business
+C00450,Customer 450,Customer450@Example.com,Austria,2023-05-08,Corporate
+C00451,Customer 451,Customer451@Example.com,Germany,2023-11-18,Consumer
+C00452,Customer 452,,CH,2023-03-08,Small Business
+C00453,Customer 453,Customer453@Example.com,Deutschland,21.07.2023,Consumer
+C00454,Customer 454,Customer454@Example.com,CH,07.07.2022,Small Business
+C00455,Customer 455,Customer455@Example.com,DE,2023-01-25,Consumer
+C00456,Customer 456,Customer456@Example.com,FR,14.06.2022,Corporate
+C00457,Customer 457,Customer457@Example.com,DE,2022-04-25,Consumer
+C00458,Customer 458,Customer458@Example.com,FR,2023-08-29,Consumer
+C00459,Customer 459,Customer459@Example.com,AT,2022-05-22,Consumer
+C00460,Customer 460,Customer460@Example.com,Austria,2023-11-21,Consumer
+C00461,Customer 461,Customer461@Example.com,Österreich,2024-05-16,Consumer
+C00462,Customer 462,Customer462@Example.com,Germany,08.02.2023,Consumer
+C00463,Customer 463,Customer463@Example.com,Deutschland,2022-08-09,Small Business
+C00464,Customer 464,Customer464@Example.com,germany ,2023-06-07,Consumer
+C00465,Customer 465,Customer465@Example.com,Schweiz,20.02.2024,Corporate
+C00466,Customer 466,Customer466@Example.com,FR,18.09.2022,Consumer
+C00467,Customer 467,Customer467@Example.com,Frankreich,09.09.2023,Corporate
+C00468,Customer 468,Customer468@Example.com,Germany,2023-11-03,Consumer
+C00469,Customer 469,Customer469@Example.com,DE,30.10.2023,Consumer
+C00470,Customer 470,Customer470@Example.com,germany ,28.03.2023,Small Business
+C00471,Customer 471,Customer471@Example.com,Deutschland,17.11.2022,Consumer
+C00472,Customer 472,Customer472@Example.com,Deutschland,2023-10-24,Consumer
+C00473,Customer 473,Customer473@Example.com,DE,2022-06-24,Corporate
+C00474,Customer 474,Customer474@Example.com,Schweiz,11.02.2024,Consumer
+C00475,Customer 475,Customer475@Example.com,France,26.08.2023,Consumer
+C00476,Customer 476,Customer476@Example.com,Österreich,2022-12-03,Consumer
+C00477,Customer 477,Customer477@Example.com,Austria,2022-02-20,Corporate
+C00478,Customer 478,Customer478@Example.com,Deutschland,22.08.2022,Corporate
+C00479,Customer 479,Customer479@Example.com,Schweiz,2022-11-28,Small Business
+C00480,Customer 480,Customer480@Example.com,Frankreich,2022-12-14,Consumer
+C00481,Customer 481,Customer481@Example.com,CH,2023-03-27,Consumer
+C00482,Customer 482,Customer482@Example.com,Germany,22.12.2023,Consumer
+C00483,Customer 483,Customer483@Example.com,Netherlands,2022-10-25,Consumer
+C00484,Customer 484,Customer484@Example.com,DE,09.11.2023,Corporate
+C00485,Customer 485,Customer485@Example.com,CH,23.06.2023,Consumer
+C00486,Customer 486,Customer486@Example.com,Netherlands,23.04.2024,Small Business
+C00487,Customer 487,Customer487@Example.com,Schweiz,02.02.2022,Consumer
+C00488,Customer 488,Customer488@Example.com,germany ,2023-04-28,Consumer
+C00489,Customer 489,Customer489@Example.com,Switzerland,2024-05-27,Consumer
+C00490,Customer 490,Customer490@Example.com,DE,27.06.2022,Consumer
+C00491,Customer 491,Customer491@Example.com,Schweiz,2022-11-12,Consumer
+C00492,Customer 492,Customer492@Example.com,germany ,27.06.2023,Small Business
+C00493,Customer 493,Customer493@Example.com,Deutschland,25.07.2022,Consumer
+C00494,Customer 494,Customer494@Example.com,Netherlands,2022-06-03,Consumer
+C00495,Customer 495,Customer495@Example.com,Netherlands,03.03.2024,Consumer
+C00496,Customer 496,Customer496@Example.com,Österreich,22.07.2022,Consumer
+C00497,Customer 497,Customer497@Example.com,germany ,2022-06-15,Consumer
+C00498,Customer 498,Customer498@Example.com,Switzerland,2024-05-07,Consumer
+C00499,Customer 499,Customer499@Example.com,DE,24.05.2022,Consumer
+C00500,Customer 500,Customer500@Example.com,Netherlands,24.10.2023,Corporate
+C00501,Customer 501,Customer501@Example.com,Germany,24.10.2022,Consumer
+C00502,Customer 502,Customer502@Example.com,NL,2024-03-16,Consumer
+C00503,Customer 503,Customer503@Example.com,Germany,07.12.2022,Consumer
+C00504,Customer 504,Customer504@Example.com,FR,2022-12-11,Small Business
+C00505,Customer 505,Customer505@Example.com,AT,20.04.2024,Corporate
+C00506,Customer 506,Customer506@Example.com,Switzerland,22.01.2022,Consumer
+C00507,Customer 507,Customer507@Example.com,germany ,27.04.2023,Consumer
+C00508,Customer 508,Customer508@Example.com,DE,25.08.2022,Consumer
+C00509,Customer 509,Customer509@Example.com,FR,2024-01-07,Corporate
+C00510,Customer 510,Customer510@Example.com,DE,31.03.2022,Corporate
+C00511,Customer 511,Customer511@Example.com,germany ,15.05.2022,Consumer
+C00512,Customer 512,Customer512@Example.com,NL,2024-04-28,Consumer
+C00513,Customer 513,Customer513@Example.com,Deutschland,13.05.2023,Consumer
+C00514,Customer 514,Customer514@Example.com,CH,2022-07-21,Consumer
+C00515,Customer 515,Customer515@Example.com,Germany,26.09.2022,Corporate
+C00516,Customer 516,Customer516@Example.com,FR,2023-08-09,Consumer
+C00517,Customer 517,Customer517@Example.com,germany ,2024-06-12,Consumer
+C00518,Customer 518,Customer518@Example.com,germany ,18.07.2023,Consumer
+C00519,Customer 519,Customer519@Example.com,Netherlands,18.12.2023,Consumer
+C00520,Customer 520,Customer520@Example.com,Germany,14.01.2024,Corporate
+C00521,Customer 521,Customer521@Example.com,Deutschland,2023-10-24,Corporate
+C00522,Customer 522,Customer522@Example.com,Switzerland,2022-11-05,Small Business
+C00523,Customer 523,Customer523@Example.com,Österreich,22.03.2024,Consumer
+C00524,Customer 524,Customer524@Example.com,Deutschland,08.02.2022,Small Business
+C00525,Customer 525,Customer525@Example.com,germany ,2023-02-08,Consumer
+C00526,Customer 526,Customer526@Example.com,Netherlands,20.07.2022,Consumer
+C00527,Customer 527,Customer527@Example.com,germany ,13.06.2024,Corporate
+C00528,Customer 528,Customer528@Example.com,Germany,04.03.2022,Consumer
+C00529,Customer 529,Customer529@Example.com,Germany,2022-04-28,Corporate
+C00530,Customer 530,Customer530@Example.com,CH,2024-03-13,Small Business
+C00531,Customer 531,Customer531@Example.com,Niederlande,2022-09-15,Small Business
+C00532,Customer 532,Customer532@Example.com,Germany,20.04.2024,Consumer
+C00533,Customer 533,,germany ,2023-05-27,Corporate
+C00534,Customer 534,Customer534@Example.com,FR,2023-11-21,Consumer
+C00535,Customer 535,Customer535@Example.com,Netherlands,2024-01-19,Small Business
+C00536,Customer 536,Customer536@Example.com,France,20.06.2023,Consumer
+C00537,Customer 537,Customer537@Example.com,FR,01.03.2024,Consumer
+C00538,Customer 538,Customer538@Example.com,germany ,2022-12-19,Consumer
+C00539,Customer 539,Customer539@Example.com,FR,2022-10-21,Consumer
+C00540,Customer 540,Customer540@Example.com,Deutschland,2023-05-25,Consumer
+C00541,Customer 541,Customer541@Example.com,DE,14.02.2022,Corporate
+C00542,Customer 542,Customer542@Example.com,Deutschland,04.02.2023,Consumer
+C00543,Customer 543,Customer543@Example.com,France,19.03.2024,Consumer
+C00544,Customer 544,Customer544@Example.com,AT,2024-01-20,Corporate
+C00545,Customer 545,Customer545@Example.com,Switzerland,10.07.2022,Consumer
+C00546,Customer 546,Customer546@Example.com,Austria,20.01.2024,Small Business
+C00547,Customer 547,Customer547@Example.com,Frankreich,23.08.2022,Consumer
+C00548,Customer 548,Customer548@Example.com,Switzerland,2023-04-21,Corporate
+C00549,Customer 549,Customer549@Example.com,Austria,2023-11-16,Consumer
+C00550,Customer 550,Customer550@Example.com,germany ,2023-03-08,Consumer
+C00551,Customer 551,Customer551@Example.com,Germany,03.11.2022,Corporate
+C00552,Customer 552,Customer552@Example.com,CH,2023-12-27,Small Business
+C00553,Customer 553,Customer553@Example.com,Niederlande,26.01.2022,Corporate
+C00554,Customer 554,Customer554@Example.com,Deutschland,28.09.2023,Consumer
+C00555,Customer 555,Customer555@Example.com,Germany,12.02.2024,Consumer
+C00556,Customer 556,Customer556@Example.com,Austria,2022-12-21,Corporate
+C00557,Customer 557,Customer557@Example.com,Austria,2022-07-03,Small Business
+C00558,Customer 558,Customer558@Example.com,DE,2024-01-30,Small Business
+C00559,Customer 559,Customer559@Example.com,Austria,04.03.2024,Consumer
+C00560,Customer 560,Customer560@Example.com,Germany,25.03.2024,Corporate
+C00561,Customer 561,Customer561@Example.com,germany ,25.10.2023,Small Business
+C00562,Customer 562,,Austria,2023-01-17,Consumer
+C00563,Customer 563,Customer563@Example.com,Schweiz,21.10.2022,Consumer
+C00564,Customer 564,Customer564@Example.com,France,2024-04-01,Consumer
+C00565,Customer 565,Customer565@Example.com,CH,2023-10-17,Consumer
+C00566,Customer 566,Customer566@Example.com,DE,17.09.2023,Small Business
+C00567,Customer 567,Customer567@Example.com,germany ,2024-03-07,Consumer
+C00568,Customer 568,Customer568@Example.com,France,13.04.2023,Small Business
+C00569,Customer 569,Customer569@Example.com,Germany,2022-10-27,Corporate
+C00570,Customer 570,Customer570@Example.com,germany ,2022-07-25,Consumer
+C00571,Customer 571,Customer571@Example.com,DE,01.07.2022,Consumer
+C00572,Customer 572,Customer572@Example.com,germany ,22.07.2023,Corporate
+C00573,Customer 573,Customer573@Example.com,Niederlande,29.07.2022,Consumer
+C00574,Customer 574,Customer574@Example.com,Deutschland,03.07.2023,Small Business
+C00575,Customer 575,Customer575@Example.com,FR,2023-02-24,Corporate
+C00576,Customer 576,Customer576@Example.com,germany ,14.02.2024,Consumer
+C00577,Customer 577,Customer577@Example.com,DE,14.06.2024,Consumer
+C00578,Customer 578,Customer578@Example.com,DE,2023-01-16,Corporate
+C00579,Customer 579,Customer579@Example.com,germany ,2023-03-19,Small Business
+C00580,Customer 580,Customer580@Example.com,Switzerland,18.07.2023,Consumer
+C00581,Customer 581,Customer581@Example.com,Niederlande,2024-05-29,Consumer
+C00582,Customer 582,Customer582@Example.com,Frankreich,16.06.2022,Small Business
+C00583,Customer 583,Customer583@Example.com,Germany,21.09.2023,Consumer
+C00584,Customer 584,Customer584@Example.com,Deutschland,11.08.2022,Consumer
+C00585,Customer 585,Customer585@Example.com,Germany,2023-05-20,Consumer
+C00586,Customer 586,,Österreich,2023-12-05,Consumer
+C00587,Customer 587,Customer587@Example.com,NL,2023-03-01,Consumer
+C00588,Customer 588,Customer588@Example.com,DE,20.03.2023,Consumer
+C00589,Customer 589,Customer589@Example.com,Germany,24.09.2023,Consumer
+C00590,Customer 590,Customer590@Example.com,NL,2022-01-30,Consumer
+C00591,Customer 591,Customer591@Example.com,Schweiz,2022-01-26,Small Business
+C00592,Customer 592,Customer592@Example.com,DE,2023-04-11,Small Business
+C00593,Customer 593,Customer593@Example.com,germany ,2024-05-11,Consumer
+C00594,Customer 594,Customer594@Example.com,Deutschland,31.01.2024,Consumer
+C00595,Customer 595,Customer595@Example.com,Niederlande,2023-03-06,Small Business
+C00596,Customer 596,Customer596@Example.com,FR,07.03.2024,Consumer
+C00597,Customer 597,Customer597@Example.com,germany ,27.03.2022,Consumer
+C00598,Customer 598,Customer598@Example.com,DE,30.03.2024,Consumer
+C00599,Customer 599,Customer599@Example.com,Deutschland,2023-11-14,Corporate
+C00600,Customer 600,Customer600@Example.com,DE,2022-10-06,Corporate
+C00601,Customer 601,Customer601@Example.com,Schweiz,08.03.2024,Corporate
+C00602,Customer 602,Customer602@Example.com,DE,2023-05-13,Consumer
+C00603,Customer 603,Customer603@Example.com,DE,2023-10-05,Corporate
+C00604,Customer 604,Customer604@Example.com,Deutschland,21.01.2024,Corporate
+C00605,Customer 605,Customer605@Example.com,germany ,31.05.2022,Corporate
+C00606,Customer 606,Customer606@Example.com,Frankreich,2024-06-01,Small Business
+C00607,Customer 607,Customer607@Example.com,germany ,2023-11-09,Corporate
+C00608,Customer 608,Customer608@Example.com,Switzerland,22.02.2022,Consumer
+C00609,Customer 609,Customer609@Example.com,NL,2023-12-03,Consumer
+C00610,Customer 610,Customer610@Example.com,DE,2023-01-15,Consumer
+C00611,Customer 611,Customer611@Example.com,Frankreich,10.09.2022,Consumer
+C00612,Customer 612,Customer612@Example.com,NL,19.02.2022,Consumer
+C00613,Customer 613,Customer613@Example.com,DE,2023-04-22,Small Business
+C00614,Customer 614,Customer614@Example.com,DE,2022-01-17,Corporate
+C00615,Customer 615,Customer615@Example.com,AT,2022-12-16,Small Business
+C00616,Customer 616,Customer616@Example.com,germany ,2023-02-22,Consumer
+C00617,Customer 617,Customer617@Example.com,germany ,01.05.2024,Consumer
+C00618,Customer 618,Customer618@Example.com,germany ,2023-10-16,Small Business
+C00619,Customer 619,Customer619@Example.com,NL,13.04.2022,Corporate
+C00620,Customer 620,Customer620@Example.com,germany ,2023-11-13,Consumer
+C00621,Customer 621,Customer621@Example.com,Deutschland,2022-04-16,Consumer
+C00622,Customer 622,Customer622@Example.com,Germany,2024-01-04,Consumer
+C00623,Customer 623,Customer623@Example.com,FR,16.05.2022,Consumer
+C00624,Customer 624,Customer624@Example.com,Germany,03.12.2023,Consumer
+C00625,Customer 625,Customer625@Example.com,Deutschland,2022-04-14,Consumer
+C00626,Customer 626,Customer626@Example.com,DE,2022-08-30,Consumer
+C00627,Customer 627,Customer627@Example.com,Switzerland,28.02.2023,Small Business
+C00628,Customer 628,Customer628@Example.com,Germany,2022-11-02,Consumer
+C00629,Customer 629,Customer629@Example.com,DE,14.05.2023,Consumer
+C00630,Customer 630,Customer630@Example.com,Germany,2023-04-24,Small Business
+C00631,Customer 631,Customer631@Example.com,germany ,2023-09-30,Consumer
+C00632,Customer 632,Customer632@Example.com,Switzerland,2023-02-02,Corporate
+C00633,Customer 633,Customer633@Example.com,DE,28.04.2023,Small Business
+C00634,Customer 634,Customer634@Example.com,FR,2024-05-02,Corporate
+C00635,Customer 635,Customer635@Example.com,Germany,06.09.2022,Consumer
+C00636,Customer 636,Customer636@Example.com,Deutschland,03.07.2022,Small Business
+C00637,Customer 637,Customer637@Example.com,Deutschland,2023-08-29,Consumer
+C00638,Customer 638,Customer638@Example.com,Germany,2023-05-19,Consumer
+C00639,Customer 639,Customer639@Example.com,AT,2023-03-03,Corporate
+C00640,Customer 640,Customer640@Example.com,Deutschland,19.05.2023,Small Business
+C00641,Customer 641,Customer641@Example.com,Deutschland,2022-04-03,Small Business
+C00642,Customer 642,Customer642@Example.com,germany ,18.09.2023,Consumer
+C00643,Customer 643,Customer643@Example.com,NL,2024-03-27,Consumer
+C00644,Customer 644,Customer644@Example.com,germany ,2022-03-09,Consumer
+C00645,Customer 645,Customer645@Example.com,germany ,2022-02-27,Corporate
+C00646,Customer 646,Customer646@Example.com,Deutschland,2024-06-14,Consumer
+C00647,Customer 647,Customer647@Example.com,FR,27.04.2022,Consumer
+C00648,Customer 648,Customer648@Example.com,Deutschland,02.10.2023,Consumer
+C00649,Customer 649,Customer649@Example.com,Deutschland,12.10.2023,Small Business
+C00650,Customer 650,Customer650@Example.com,France,27.03.2023,Consumer
+C00651,Customer 651,Customer651@Example.com,germany ,08.07.2022,Consumer
+C00652,Customer 652,Customer652@Example.com,Deutschland,21.11.2022,Consumer
+C00653,Customer 653,Customer653@Example.com,Germany,25.03.2022,Corporate
+C00654,Customer 654,Customer654@Example.com,Deutschland,2024-04-18,Consumer
+C00655,Customer 655,Customer655@Example.com,DE,17.04.2023,Consumer
+C00656,Customer 656,Customer656@Example.com,germany ,28.12.2022,Consumer
+C00657,Customer 657,Customer657@Example.com,Schweiz,20.02.2024,Small Business
+C00658,Customer 658,Customer658@Example.com,germany ,2023-10-26,Consumer
+C00659,Customer 659,Customer659@Example.com,germany ,2023-06-19,Consumer
+C00660,Customer 660,Customer660@Example.com,Schweiz,2023-04-17,Consumer
+C00661,Customer 661,,France,01.04.2023,Consumer
+C00662,Customer 662,Customer662@Example.com,DE,06.03.2023,Consumer
+C00663,Customer 663,Customer663@Example.com,Austria,15.11.2023,Small Business
+C00664,Customer 664,Customer664@Example.com,Deutschland,2022-07-13,Consumer
+C00665,Customer 665,Customer665@Example.com,DE,2022-05-03,Corporate
+C00666,Customer 666,,Deutschland,14.10.2023,Consumer
+C00667,Customer 667,Customer667@Example.com,Österreich,2022-07-29,Small Business
+C00668,Customer 668,Customer668@Example.com,Switzerland,2022-07-02,Consumer
+C00669,Customer 669,Customer669@Example.com,Netherlands,2024-03-07,Consumer
+C00670,Customer 670,Customer670@Example.com,DE,07.05.2024,Consumer
+C00671,Customer 671,Customer671@Example.com,Deutschland,2023-11-13,Corporate
+C00672,Customer 672,Customer672@Example.com,Deutschland,2023-07-29,Consumer
+C00673,Customer 673,Customer673@Example.com,Niederlande,2023-06-22,Consumer
+C00674,Customer 674,Customer674@Example.com,Deutschland,09.04.2023,Consumer
+C00675,Customer 675,Customer675@Example.com,Germany,2024-04-20,Consumer
+C00676,Customer 676,Customer676@Example.com,CH,07.02.2023,Corporate
+C00677,Customer 677,Customer677@Example.com,germany ,20.04.2024,Consumer
+C00678,Customer 678,Customer678@Example.com,Schweiz,07.02.2022,Small Business
+C00679,Customer 679,Customer679@Example.com,Österreich,10.04.2023,Consumer
+C00680,Customer 680,Customer680@Example.com,Germany,23.01.2023,Corporate
+C00681,Customer 681,Customer681@Example.com,Germany,23.03.2023,Consumer
+C00682,Customer 682,Customer682@Example.com,DE,25.07.2022,Corporate
+C00683,Customer 683,Customer683@Example.com,NL,2024-04-05,Consumer
+C00684,Customer 684,Customer684@Example.com,Germany,2023-12-19,Consumer
+C00685,Customer 685,Customer685@Example.com,FR,2023-11-15,Small Business
+C00686,Customer 686,Customer686@Example.com,Deutschland,29.01.2023,Consumer
+C00687,Customer 687,Customer687@Example.com,Schweiz,2022-03-11,Small Business
+C00688,Customer 688,Customer688@Example.com,DE,08.11.2023,Small Business
+C00689,Customer 689,Customer689@Example.com,germany ,2022-08-28,Consumer
+C00690,Customer 690,Customer690@Example.com,DE,19.04.2024,Consumer
+C00691,Customer 691,Customer691@Example.com,AT,30.09.2022,Consumer
+C00692,Customer 692,,Deutschland,22.10.2023,Consumer
+C00693,Customer 693,Customer693@Example.com,germany ,2022-08-31,Consumer
+C00694,Customer 694,Customer694@Example.com,Österreich,2022-11-22,Consumer
+C00695,Customer 695,Customer695@Example.com,Austria,2024-02-16,Consumer
+C00696,Customer 696,Customer696@Example.com,NL,2023-12-21,Small Business
+C00697,Customer 697,Customer697@Example.com,Deutschland,2022-10-27,Corporate
+C00698,Customer 698,Customer698@Example.com,DE,2023-10-20,Consumer
+C00699,Customer 699,Customer699@Example.com,Deutschland,06.04.2024,Small Business
+C00700,Customer 700,Customer700@Example.com,germany ,2022-03-18,Corporate
+C00701,Customer 701,Customer701@Example.com,Germany,17.11.2022,Small Business
+C00702,Customer 702,Customer702@Example.com,Deutschland,20.08.2022,Consumer
+C00703,Customer 703,Customer703@Example.com,Germany,25.02.2024,Small Business
+C00704,Customer 704,Customer704@Example.com,Deutschland,06.08.2022,Consumer
+C00705,Customer 705,Customer705@Example.com,Niederlande,22.04.2023,Consumer
+C00706,Customer 706,Customer706@Example.com,Switzerland,23.07.2022,Consumer
+C00707,Customer 707,Customer707@Example.com,Germany,2023-12-22,Corporate
+C00708,Customer 708,Customer708@Example.com,DE,2023-03-29,Consumer
+C00709,Customer 709,Customer709@Example.com,DE,28.04.2022,Corporate
+C00710,Customer 710,Customer710@Example.com,Netherlands,2022-05-06,Consumer
+C00711,Customer 711,Customer711@Example.com,Deutschland,2022-10-25,Consumer
+C00712,Customer 712,Customer712@Example.com,Frankreich,2023-12-25,Consumer
+C00713,Customer 713,Customer713@Example.com,DE,2023-09-09,Small Business
+C00714,Customer 714,Customer714@Example.com,France,22.12.2023,Corporate
+C00715,Customer 715,Customer715@Example.com,Deutschland,30.05.2022,Small Business
+C00716,Customer 716,Customer716@Example.com,germany ,2024-05-19,Consumer
+C00717,Customer 717,Customer717@Example.com,Germany,2022-05-11,Corporate
+C00718,Customer 718,Customer718@Example.com,Germany,2024-03-08,Consumer
+C00719,Customer 719,Customer719@Example.com,Germany,2024-01-20,Corporate
+C00720,Customer 720,Customer720@Example.com,Niederlande,02.08.2022,Corporate
+C00721,Customer 721,,AT,15.04.2024,Consumer
+C00722,Customer 722,Customer722@Example.com,Germany,2024-02-22,Corporate
+C00723,Customer 723,Customer723@Example.com,Deutschland,21.04.2024,Consumer
+C00724,Customer 724,Customer724@Example.com,DE,2024-01-30,Consumer
+C00725,Customer 725,Customer725@Example.com,Germany,2024-03-31,Consumer
+C00726,Customer 726,Customer726@Example.com,FR,2023-03-03,Small Business
+C00727,Customer 727,Customer727@Example.com,DE,13.09.2022,Small Business
+C00728,Customer 728,Customer728@Example.com,FR,24.02.2023,Consumer
+C00729,Customer 729,Customer729@Example.com,germany ,2022-03-20,Consumer
+C00730,Customer 730,Customer730@Example.com,germany ,16.01.2023,Consumer
+C00731,Customer 731,Customer731@Example.com,DE,02.06.2023,Corporate
+C00732,Customer 732,Customer732@Example.com,germany ,2022-12-27,Consumer
+C00733,Customer 733,Customer733@Example.com,Deutschland,05.01.2022,Consumer
+C00734,Customer 734,Customer734@Example.com,germany ,2024-01-09,Consumer
+C00735,Customer 735,Customer735@Example.com,germany ,2022-08-29,Consumer
+C00736,Customer 736,Customer736@Example.com,Niederlande,16.10.2022,Consumer
+C00737,Customer 737,Customer737@Example.com,Deutschland,2022-03-16,Consumer
+C00738,Customer 738,Customer738@Example.com,Deutschland,2023-05-13,Consumer
+C00739,Customer 739,Customer739@Example.com,Schweiz,2023-01-12,Consumer
+C00740,Customer 740,Customer740@Example.com,FR,22.11.2022,Consumer
+C00741,Customer 741,Customer741@Example.com,Schweiz,28.01.2023,Small Business
+C00742,Customer 742,Customer742@Example.com,Germany,2023-11-12,Consumer
+C00743,Customer 743,Customer743@Example.com,CH,14.10.2023,Consumer
+C00744,Customer 744,Customer744@Example.com,Österreich,13.04.2022,Corporate
+C00745,Customer 745,Customer745@Example.com,Netherlands,24.06.2023,Consumer
+C00746,Customer 746,Customer746@Example.com,DE,05.05.2024,Consumer
+C00747,Customer 747,Customer747@Example.com,CH,2023-07-19,Small Business
+C00748,Customer 748,Customer748@Example.com,Frankreich,04.09.2023,Consumer
+C00749,Customer 749,Customer749@Example.com,germany ,17.07.2022,Consumer
+C00750,Customer 750,Customer750@Example.com,Austria,03.11.2023,Consumer
+C00751,Customer 751,Customer751@Example.com,France,2022-03-13,Corporate
+C00752,Customer 752,Customer752@Example.com,France,21.12.2023,Consumer
+C00753,Customer 753,Customer753@Example.com,germany ,06.02.2022,Consumer
+C00754,Customer 754,Customer754@Example.com,Deutschland,2023-07-22,Small Business
+C00755,Customer 755,Customer755@Example.com,germany ,05.05.2022,Consumer
+C00756,Customer 756,Customer756@Example.com,Germany,2022-03-27,Consumer
+C00757,Customer 757,Customer757@Example.com,France,2023-05-25,Consumer
+C00758,Customer 758,Customer758@Example.com,Netherlands,2023-09-29,Consumer
+C00759,Customer 759,Customer759@Example.com,AT,26.04.2024,Consumer
+C00760,Customer 760,Customer760@Example.com,FR,2022-07-01,Consumer
+C00761,Customer 761,Customer761@Example.com,AT,11.05.2023,Consumer
+C00762,Customer 762,Customer762@Example.com,Netherlands,2023-12-28,Corporate
+C00763,Customer 763,Customer763@Example.com,Deutschland,2023-10-07,Consumer
+C00764,Customer 764,Customer764@Example.com,Austria,2023-01-14,Corporate
+C00765,Customer 765,Customer765@Example.com,Germany,24.04.2023,Small Business
+C00766,Customer 766,Customer766@Example.com,France,2022-08-25,Consumer
+C00767,Customer 767,Customer767@Example.com,Netherlands,09.11.2023,Consumer
+C00768,Customer 768,Customer768@Example.com,Germany,2023-07-21,Small Business
+C00769,Customer 769,Customer769@Example.com,NL,2023-11-23,Consumer
+C00770,Customer 770,Customer770@Example.com,Deutschland,05.12.2022,Corporate
+C00771,Customer 771,Customer771@Example.com,DE,2024-02-27,Corporate
+C00772,Customer 772,Customer772@Example.com,germany ,2023-05-16,Consumer
+C00773,Customer 773,Customer773@Example.com,germany ,24.11.2023,Consumer
+C00774,Customer 774,Customer774@Example.com,FR,04.05.2022,Consumer
+C00775,Customer 775,Customer775@Example.com,Österreich,01.01.2024,Consumer
+C00776,Customer 776,Customer776@Example.com,Germany,2023-04-27,Consumer
+C00777,Customer 777,Customer777@Example.com,Niederlande,2024-02-01,Consumer
+C00778,Customer 778,Customer778@Example.com,germany ,11.07.2023,Consumer
+C00779,Customer 779,Customer779@Example.com,Netherlands,03.10.2023,Corporate
+C00780,Customer 780,Customer780@Example.com,FR,2023-01-05,Consumer
+C00781,Customer 781,Customer781@Example.com,Österreich,2022-06-16,Small Business
+C00782,Customer 782,Customer782@Example.com,germany ,2022-05-04,Consumer
+C00783,Customer 783,Customer783@Example.com,Deutschland,19.04.2023,Consumer
+C00784,Customer 784,Customer784@Example.com,Netherlands,2024-02-15,Consumer
+C00785,Customer 785,,Deutschland,2022-08-20,Consumer
+C00786,Customer 786,Customer786@Example.com,DE,2023-09-06,Consumer
+C00787,Customer 787,Customer787@Example.com,germany ,2022-04-08,Consumer
+C00788,Customer 788,Customer788@Example.com,DE,28.12.2022,Consumer
+C00789,Customer 789,Customer789@Example.com,Germany,2023-07-27,Consumer
+C00790,Customer 790,Customer790@Example.com,Deutschland,16.10.2023,Small Business
+C00791,Customer 791,Customer791@Example.com,DE,2022-07-28,Consumer
+C00792,Customer 792,Customer792@Example.com,France,18.01.2024,Consumer
+C00793,Customer 793,Customer793@Example.com,CH,2023-08-28,Corporate
+C00794,Customer 794,Customer794@Example.com,Netherlands,2022-03-12,Consumer
+C00795,Customer 795,Customer795@Example.com,Niederlande,13.09.2022,Corporate
+C00796,Customer 796,Customer796@Example.com,CH,12.09.2023,Consumer
+C00797,Customer 797,Customer797@Example.com,Niederlande,31.05.2022,Consumer
+C00798,Customer 798,Customer798@Example.com,Deutschland,2022-05-21,Consumer
+C00799,Customer 799,Customer799@Example.com,Österreich,11.01.2023,Consumer
+C00800,Customer 800,Customer800@Example.com,Germany,2022-10-06,Small Business
+C00801,Customer 801,Customer801@Example.com,germany ,2022-10-04,Small Business
+C00802,Customer 802,Customer802@Example.com,DE,2024-01-28,Small Business
+C00803,Customer 803,Customer803@Example.com,Österreich,18.06.2023,Consumer
+C00804,Customer 804,Customer804@Example.com,Germany,2024-06-10,Small Business
+C00805,Customer 805,Customer805@Example.com,DE,2023-06-21,Consumer
+C00806,Customer 806,Customer806@Example.com,germany ,2023-05-13,Consumer
+C00807,Customer 807,Customer807@Example.com,germany ,30.03.2023,Corporate
+C00808,Customer 808,Customer808@Example.com,France,05.06.2023,Consumer
+C00809,Customer 809,Customer809@Example.com,AT,30.11.2022,Consumer
+C00810,Customer 810,Customer810@Example.com,Austria,2022-05-18,Corporate
+C00811,Customer 811,Customer811@Example.com,germany ,13.06.2022,Corporate
+C00812,Customer 812,Customer812@Example.com,Deutschland,15.03.2022,Consumer
+C00813,Customer 813,Customer813@Example.com,Deutschland,2023-12-10,Corporate
+C00814,Customer 814,,Niederlande,2022-09-27,Small Business
+C00815,Customer 815,Customer815@Example.com,germany ,2024-03-03,Consumer
+C00816,Customer 816,Customer816@Example.com,Germany,11.07.2023,Consumer
+C00817,Customer 817,Customer817@Example.com,Germany,2022-01-23,Consumer
+C00818,Customer 818,Customer818@Example.com,Germany,25.06.2023,Corporate
+C00819,Customer 819,Customer819@Example.com,Germany,30.10.2023,Consumer
+C00820,Customer 820,Customer820@Example.com,germany ,2023-12-26,Small Business
+C00821,Customer 821,Customer821@Example.com,France,2022-09-25,Consumer
+C00822,Customer 822,Customer822@Example.com,germany ,2023-11-22,Consumer
+C00823,Customer 823,Customer823@Example.com,germany ,2022-07-16,Small Business
+C00824,Customer 824,Customer824@Example.com,Germany,2023-01-24,Consumer
+C00825,Customer 825,Customer825@Example.com,Niederlande,2023-09-06,Corporate
+C00826,Customer 826,Customer826@Example.com,AT,30.10.2022,Consumer
+C00827,Customer 827,Customer827@Example.com,germany ,2022-01-30,Consumer
+C00828,Customer 828,Customer828@Example.com,Deutschland,2022-10-09,Corporate
+C00829,Customer 829,Customer829@Example.com,germany ,28.04.2023,Consumer
+C00830,Customer 830,Customer830@Example.com,DE,10.04.2024,Consumer
+C00831,Customer 831,Customer831@Example.com,France,26.03.2023,Consumer
+C00832,Customer 832,Customer832@Example.com,germany ,2022-11-22,Small Business
+C00833,Customer 833,Customer833@Example.com,germany ,2023-02-18,Corporate
+C00834,Customer 834,Customer834@Example.com,Deutschland,06.09.2022,Consumer
+C00835,Customer 835,Customer835@Example.com,Frankreich,05.11.2023,Small Business
+C00836,Customer 836,,germany ,29.11.2023,Corporate
+C00837,Customer 837,Customer837@Example.com,Deutschland,2022-07-01,Consumer
+C00838,Customer 838,Customer838@Example.com,Switzerland,28.06.2023,Consumer
+C00839,Customer 839,Customer839@Example.com,Austria,2022-06-30,Corporate
+C00840,Customer 840,Customer840@Example.com,Netherlands,2023-03-31,Consumer
+C00841,Customer 841,Customer841@Example.com,France,22.11.2022,Consumer
+C00842,Customer 842,Customer842@Example.com,Austria,2024-05-07,Corporate
+C00843,Customer 843,Customer843@Example.com,NL,2022-10-14,Consumer
+C00844,Customer 844,Customer844@Example.com,DE,26.06.2022,Consumer
+C00845,Customer 845,Customer845@Example.com,Germany,27.03.2023,Corporate
+C00846,Customer 846,Customer846@Example.com,Deutschland,2024-02-29,Consumer
+C00847,Customer 847,Customer847@Example.com,Deutschland,2023-09-26,Consumer
+C00848,Customer 848,Customer848@Example.com,Frankreich,2023-03-02,Consumer
+C00849,Customer 849,Customer849@Example.com,DE,2022-04-21,Consumer
+C00850,Customer 850,Customer850@Example.com,Schweiz,14.06.2022,Consumer
+C00851,Customer 851,Customer851@Example.com,DE,2022-02-19,Consumer
+C00852,Customer 852,Customer852@Example.com,FR,09.03.2023,Consumer
+C00853,Customer 853,Customer853@Example.com,Switzerland,29.07.2023,Corporate
+C00854,Customer 854,Customer854@Example.com,FR,21.11.2022,Corporate
+C00855,Customer 855,Customer855@Example.com,DE,2023-07-16,Consumer
+C00856,Customer 856,Customer856@Example.com,germany ,09.07.2022,Consumer
+C00857,Customer 857,Customer857@Example.com,DE,08.02.2024,Consumer
+C00858,Customer 858,Customer858@Example.com,DE,01.08.2023,Consumer
+C00859,Customer 859,Customer859@Example.com,AT,2023-10-13,Consumer
+C00860,Customer 860,Customer860@Example.com,DE,2022-06-13,Consumer
+C00861,Customer 861,Customer861@Example.com,Frankreich,2024-06-06,Small Business
+C00862,Customer 862,Customer862@Example.com,DE,02.10.2023,Consumer
+C00863,Customer 863,Customer863@Example.com,AT,2023-09-10,Small Business
+C00864,Customer 864,Customer864@Example.com,Germany,2022-05-15,Consumer
+C00865,Customer 865,Customer865@Example.com,DE,2024-02-10,Consumer
+C00866,Customer 866,Customer866@Example.com,AT,2022-08-22,Consumer
+C00867,Customer 867,Customer867@Example.com,Frankreich,09.07.2023,Small Business
+C00868,Customer 868,Customer868@Example.com,Österreich,09.06.2023,Consumer
+C00869,Customer 869,Customer869@Example.com,Netherlands,14.08.2023,Consumer
+C00870,Customer 870,Customer870@Example.com,germany ,2024-03-10,Consumer
+C00871,Customer 871,Customer871@Example.com,Deutschland,2023-12-25,Consumer
+C00872,Customer 872,Customer872@Example.com,AT,04.05.2022,Consumer
+C00873,Customer 873,Customer873@Example.com,germany ,2023-07-08,Consumer
+C00874,Customer 874,Customer874@Example.com,Deutschland,30.12.2022,Consumer
+C00875,Customer 875,Customer875@Example.com,germany ,18.04.2022,Small Business
+C00876,Customer 876,,AT,27.06.2022,Small Business
+C00877,Customer 877,Customer877@Example.com,Germany,2024-06-06,Small Business
+C00878,Customer 878,Customer878@Example.com,Deutschland,28.09.2023,Consumer
+C00879,Customer 879,Customer879@Example.com,Österreich,28.08.2023,Consumer
+C00880,Customer 880,Customer880@Example.com,Germany,14.12.2022,Consumer
+C00881,Customer 881,Customer881@Example.com,CH,23.05.2023,Corporate
+C00882,Customer 882,Customer882@Example.com,AT,2024-04-07,Consumer
+C00883,Customer 883,Customer883@Example.com,Frankreich,25.07.2023,Consumer
+C00884,Customer 884,Customer884@Example.com,Schweiz,2023-04-23,Corporate
+C00885,Customer 885,Customer885@Example.com,DE,2022-11-09,Consumer
+C00886,Customer 886,Customer886@Example.com,Deutschland,2024-03-31,Consumer
+C00887,Customer 887,Customer887@Example.com,Germany,2023-01-18,Small Business
+C00888,Customer 888,Customer888@Example.com,Germany,15.03.2024,Consumer
+C00889,Customer 889,Customer889@Example.com,Deutschland,2023-04-29,Small Business
+C00890,Customer 890,Customer890@Example.com,Germany,19.10.2022,Consumer
+C00891,Customer 891,Customer891@Example.com,Netherlands,2023-10-05,Consumer
+C00892,Customer 892,Customer892@Example.com,CH,16.09.2023,Corporate
+C00893,Customer 893,Customer893@Example.com,Germany,11.06.2023,Small Business
+C00894,Customer 894,Customer894@Example.com,DE,2022-08-05,Corporate
+C00895,Customer 895,Customer895@Example.com,germany ,18.04.2024,Corporate
+C00896,Customer 896,Customer896@Example.com,NL,04.07.2023,Consumer
+C00897,Customer 897,Customer897@Example.com,germany ,2024-02-07,Corporate
+C00898,Customer 898,Customer898@Example.com,DE,2022-05-04,Consumer
+C00899,Customer 899,Customer899@Example.com,germany ,2023-04-22,Consumer
+C00900,Customer 900,Customer900@Example.com,Germany,2024-04-05,Corporate
+C00901,Customer 901,,Germany,2023-12-08,Consumer
+C00902,Customer 902,Customer902@Example.com,Germany,2024-01-19,Small Business
+C00903,Customer 903,Customer903@Example.com,Germany,2024-01-01,Consumer
+C00904,Customer 904,Customer904@Example.com,Germany,2023-03-25,Corporate
+C00905,Customer 905,Customer905@Example.com,DE,21.04.2023,Consumer
+C00906,Customer 906,Customer906@Example.com,NL,20.04.2024,Consumer
+C00907,Customer 907,Customer907@Example.com,germany ,06.04.2022,Corporate
+C00908,Customer 908,Customer908@Example.com,germany ,2022-02-13,Consumer
+C00909,Customer 909,Customer909@Example.com,Germany,2023-09-01,Consumer
+C00910,Customer 910,Customer910@Example.com,Germany,29.08.2022,Consumer
+C00911,Customer 911,Customer911@Example.com,Deutschland,2022-02-28,Small Business
+C00912,Customer 912,Customer912@Example.com,Germany,2022-09-15,Consumer
+C00913,Customer 913,Customer913@Example.com,Germany,2023-12-10,Small Business
+C00914,Customer 914,Customer914@Example.com,DE,17.02.2022,Consumer
+C00915,Customer 915,Customer915@Example.com,germany ,2023-04-24,Consumer
+C00916,Customer 916,Customer916@Example.com,germany ,2023-12-21,Small Business
+C00917,Customer 917,Customer917@Example.com,germany ,20.02.2023,Corporate
+C00918,Customer 918,Customer918@Example.com,Germany,2023-03-27,Consumer
+C00919,Customer 919,Customer919@Example.com,Deutschland,2023-06-01,Corporate
+C00920,Customer 920,Customer920@Example.com,Switzerland,29.04.2023,Small Business
+C00921,Customer 921,Customer921@Example.com,Österreich,2023-09-26,Consumer
+C00922,Customer 922,Customer922@Example.com,Germany,05.03.2022,Corporate
+C00923,Customer 923,Customer923@Example.com,Deutschland,2022-10-22,Consumer
+C00924,Customer 924,Customer924@Example.com,Germany,06.04.2024,Small Business
+C00925,Customer 925,Customer925@Example.com,germany ,2023-08-21,Consumer
+C00926,Customer 926,Customer926@Example.com,DE,2022-09-11,Consumer
+C00927,Customer 927,Customer927@Example.com,FR,21.06.2022,Small Business
+C00928,Customer 928,Customer928@Example.com,Germany,2024-03-12,Consumer
+C00929,Customer 929,Customer929@Example.com,germany ,2023-11-08,Corporate
+C00930,Customer 930,Customer930@Example.com,DE,22.07.2022,Consumer
+C00931,Customer 931,Customer931@Example.com,AT,2022-11-23,Consumer
+C00932,Customer 932,Customer932@Example.com,FR,08.06.2022,Consumer
+C00933,Customer 933,Customer933@Example.com,DE,2022-03-26,Corporate
+C00934,Customer 934,Customer934@Example.com,germany ,03.11.2022,Consumer
+C00935,Customer 935,,germany ,17.02.2022,Consumer
+C00936,Customer 936,Customer936@Example.com,DE,2022-11-23,Corporate
+C00937,Customer 937,Customer937@Example.com,CH,2023-08-23,Consumer
+C00938,Customer 938,,germany ,2022-09-26,Small Business
+C00939,Customer 939,Customer939@Example.com,germany ,2022-07-25,Small Business
+C00940,Customer 940,Customer940@Example.com,France,2022-09-16,Consumer
+C00941,Customer 941,Customer941@Example.com,Österreich,25.04.2022,Consumer
+C00942,Customer 942,Customer942@Example.com,Schweiz,2024-01-16,Small Business
+C00943,Customer 943,Customer943@Example.com,Deutschland,2023-08-13,Consumer
+C00944,Customer 944,,Deutschland,31.01.2023,Consumer
+C00945,Customer 945,Customer945@Example.com,Frankreich,2022-04-22,Consumer
+C00946,Customer 946,Customer946@Example.com,Niederlande,17.03.2023,Consumer
+C00947,Customer 947,Customer947@Example.com,FR,2024-01-01,Consumer
+C00948,Customer 948,Customer948@Example.com,Frankreich,12.09.2022,Small Business
+C00949,Customer 949,Customer949@Example.com,DE,2023-06-04,Consumer
+C00950,Customer 950,Customer950@Example.com,Deutschland,27.03.2023,Consumer
+C00951,Customer 951,Customer951@Example.com,NL,2024-01-10,Consumer
+C00952,Customer 952,Customer952@Example.com,Germany,2022-04-21,Consumer
+C00953,Customer 953,Customer953@Example.com,FR,2022-12-07,Small Business
+C00954,Customer 954,,Germany,2022-04-26,Corporate
+C00955,Customer 955,Customer955@Example.com,DE,2024-05-07,Consumer
+C00956,Customer 956,Customer956@Example.com,FR,03.06.2022,Consumer
+C00957,Customer 957,Customer957@Example.com,Germany,2023-01-26,Small Business
+C00958,Customer 958,Customer958@Example.com,Schweiz,03.08.2023,Corporate
+C00959,Customer 959,Customer959@Example.com,FR,15.04.2024,Small Business
+C00960,Customer 960,Customer960@Example.com,Deutschland,01.05.2022,Consumer
+C00961,Customer 961,Customer961@Example.com,Niederlande,2024-02-17,Corporate
+C00962,Customer 962,Customer962@Example.com,germany ,2023-04-08,Small Business
+C00963,Customer 963,Customer963@Example.com,Germany,2022-08-21,Consumer
+C00964,Customer 964,Customer964@Example.com,AT,2023-10-28,Small Business
+C00965,Customer 965,Customer965@Example.com,germany ,2023-06-07,Small Business
+C00966,Customer 966,Customer966@Example.com,Germany,06.02.2024,Consumer
+C00967,Customer 967,Customer967@Example.com,germany ,2023-06-19,Consumer
+C00968,Customer 968,,germany ,2022-11-26,Small Business
+C00969,Customer 969,Customer969@Example.com,FR,12.01.2024,Consumer
+C00970,Customer 970,Customer970@Example.com,DE,2022-01-03,Small Business
+C00971,Customer 971,Customer971@Example.com,NL,04.11.2022,Small Business
+C00972,Customer 972,Customer972@Example.com,DE,07.02.2024,Consumer
+C00973,Customer 973,Customer973@Example.com,France,2022-07-10,Small Business
+C00974,Customer 974,Customer974@Example.com,Germany,16.11.2022,Corporate
+C00975,Customer 975,Customer975@Example.com,FR,20.06.2022,Consumer
+C00976,Customer 976,Customer976@Example.com,Deutschland,21.09.2022,Corporate
+C00977,Customer 977,Customer977@Example.com,Germany,2023-07-04,Small Business
+C00978,Customer 978,Customer978@Example.com,DE,23.11.2023,Consumer
+C00979,Customer 979,Customer979@Example.com,Schweiz,2023-12-30,Corporate
+C00980,Customer 980,Customer980@Example.com,Germany,23.06.2023,Consumer
+C00981,Customer 981,Customer981@Example.com,Germany,2022-06-19,Consumer
+C00982,Customer 982,Customer982@Example.com,Deutschland,12.08.2022,Small Business
+C00983,Customer 983,Customer983@Example.com,Niederlande,2022-08-29,Consumer
+C00984,Customer 984,Customer984@Example.com,DE,2022-08-02,Consumer
+C00985,Customer 985,Customer985@Example.com,Austria,2024-06-10,Consumer
+C00986,Customer 986,Customer986@Example.com,Austria,2023-12-24,Consumer
+C00987,Customer 987,Customer987@Example.com,Deutschland,2023-03-24,Corporate
+C00988,Customer 988,Customer988@Example.com,Deutschland,19.03.2022,Consumer
+C00989,Customer 989,Customer989@Example.com,DE,04.05.2022,Consumer
+C00990,Customer 990,Customer990@Example.com,Österreich,2023-05-29,Consumer
+C00991,Customer 991,Customer991@Example.com,germany ,19.09.2023,Consumer
+C00992,Customer 992,Customer992@Example.com,DE,12.05.2024,Consumer
+C00993,Customer 993,Customer993@Example.com,DE,2023-01-15,Consumer
+C00994,Customer 994,Customer994@Example.com,FR,2024-02-12,Small Business
+C00995,Customer 995,Customer995@Example.com,Germany,2022-09-14,Consumer
+C00996,Customer 996,Customer996@Example.com,Österreich,18.09.2022,Consumer
+C00997,Customer 997,Customer997@Example.com,Germany,12.12.2022,Consumer
+C00998,Customer 998,Customer998@Example.com,germany ,2022-07-29,Consumer
+C00999,Customer 999,Customer999@Example.com,Switzerland,2022-11-11,Consumer
+C01000,Customer 1000,Customer1000@Example.com,Deutschland,2022-07-10,Small Business
+C01001,Customer 1001,Customer1001@Example.com,Österreich,04.02.2023,Small Business
+C01002,Customer 1002,Customer1002@Example.com,Schweiz,2023-01-12,Consumer
+C01003,Customer 1003,Customer1003@Example.com,DE,2023-04-21,Consumer
+C01004,Customer 1004,Customer1004@Example.com,DE,12.04.2024,Corporate
+C01005,Customer 1005,Customer1005@Example.com,DE,14.01.2022,Corporate
+C01006,Customer 1006,Customer1006@Example.com,germany ,25.08.2022,Consumer
+C01007,Customer 1007,Customer1007@Example.com,Austria,19.03.2024,Consumer
+C01008,Customer 1008,Customer1008@Example.com,Germany,17.09.2022,Small Business
+C01009,Customer 1009,Customer1009@Example.com,CH,2022-08-19,Small Business
+C01010,Customer 1010,Customer1010@Example.com,Germany,30.10.2022,Consumer
+C01011,Customer 1011,,Netherlands,2024-04-08,Corporate
+C01012,Customer 1012,Customer1012@Example.com,germany ,03.04.2022,Corporate
+C01013,Customer 1013,Customer1013@Example.com,DE,28.03.2023,Consumer
+C01014,Customer 1014,Customer1014@Example.com,France,2022-12-06,Consumer
+C01015,Customer 1015,Customer1015@Example.com,France,2022-04-19,Consumer
+C01016,Customer 1016,Customer1016@Example.com,Frankreich,2023-11-18,Small Business
+C01017,Customer 1017,Customer1017@Example.com,DE,31.10.2023,Corporate
+C01018,Customer 1018,Customer1018@Example.com,Germany,2022-12-07,Corporate
+C01019,Customer 1019,Customer1019@Example.com,Frankreich,19.04.2024,Small Business
+C01020,Customer 1020,Customer1020@Example.com,DE,05.12.2023,Consumer
+C01021,Customer 1021,Customer1021@Example.com,FR,2022-02-13,Corporate
+C01022,Customer 1022,Customer1022@Example.com,Netherlands,2022-08-10,Consumer
+C01023,Customer 1023,Customer1023@Example.com,Deutschland,2023-02-08,Small Business
+C01024,Customer 1024,Customer1024@Example.com,Germany,18.05.2024,Consumer
+C01025,Customer 1025,Customer1025@Example.com,France,02.09.2022,Small Business
+C01026,Customer 1026,Customer1026@Example.com,NL,2022-03-17,Consumer
+C01027,Customer 1027,Customer1027@Example.com,AT,14.12.2022,Consumer
+C01028,Customer 1028,,germany ,11.02.2024,Consumer
+C01029,Customer 1029,Customer1029@Example.com,DE,03.06.2024,Corporate
+C01030,Customer 1030,Customer1030@Example.com,France,2024-01-25,Consumer
+C01031,Customer 1031,Customer1031@Example.com,Germany,01.12.2022,Small Business
+C01032,Customer 1032,Customer1032@Example.com,DE,01.12.2023,Corporate
+C01033,Customer 1033,,Deutschland,2023-08-09,Consumer
+C01034,Customer 1034,Customer1034@Example.com,DE,2022-08-12,Consumer
+C01035,Customer 1035,Customer1035@Example.com,Deutschland,2023-06-05,Small Business
+C01036,Customer 1036,Customer1036@Example.com,DE,2024-02-03,Corporate
+C01037,Customer 1037,Customer1037@Example.com,Germany,29.04.2022,Small Business
+C01038,Customer 1038,Customer1038@Example.com,Deutschland,2023-08-16,Consumer
+C01039,Customer 1039,Customer1039@Example.com,Austria,2023-03-21,Consumer
+C01040,Customer 1040,Customer1040@Example.com,Deutschland,22.02.2023,Consumer
+C01041,Customer 1041,Customer1041@Example.com,Schweiz,2024-05-05,Consumer
+C01042,Customer 1042,Customer1042@Example.com,Schweiz,2022-05-07,Small Business
+C01043,Customer 1043,Customer1043@Example.com,Frankreich,2022-11-27,Consumer
+C01044,Customer 1044,Customer1044@Example.com,Deutschland,26.05.2023,Consumer
+C01045,Customer 1045,Customer1045@Example.com,Niederlande,2022-11-14,Small Business
+C01046,Customer 1046,Customer1046@Example.com,FR,10.03.2022,Consumer
+C01047,Customer 1047,Customer1047@Example.com,AT,2024-04-15,Small Business
+C01048,Customer 1048,Customer1048@Example.com,Germany,2022-07-16,Consumer
+C01049,Customer 1049,Customer1049@Example.com,germany ,04.10.2023,Small Business
+C01050,Customer 1050,Customer1050@Example.com,Deutschland,2022-02-23,Corporate
+C01051,Customer 1051,Customer1051@Example.com,Niederlande,2024-03-10,Consumer
+C01052,Customer 1052,Customer1052@Example.com,DE,2022-11-11,Small Business
+C01053,Customer 1053,Customer1053@Example.com,Germany,24.10.2022,Small Business
+C01054,Customer 1054,Customer1054@Example.com,DE,2022-02-03,Consumer
+C01055,Customer 1055,Customer1055@Example.com,Germany,06.05.2024,Consumer
+C01056,Customer 1056,Customer1056@Example.com,Deutschland,19.01.2024,Small Business
+C01057,Customer 1057,Customer1057@Example.com,Niederlande,2023-02-02,Consumer
+C01058,Customer 1058,Customer1058@Example.com,Germany,2022-05-06,Corporate
+C01059,Customer 1059,Customer1059@Example.com,Switzerland,2023-10-21,Consumer
+C01060,Customer 1060,Customer1060@Example.com,Niederlande,04.01.2022,Small Business
+C01061,Customer 1061,Customer1061@Example.com,France,08.03.2022,Corporate
+C01062,Customer 1062,Customer1062@Example.com,Germany,2022-07-28,Small Business
+C01063,Customer 1063,Customer1063@Example.com,germany ,07.06.2024,Small Business
+C01064,Customer 1064,Customer1064@Example.com,Österreich,2022-05-17,Consumer
+C01065,Customer 1065,Customer1065@Example.com,Germany,2022-02-25,Corporate
+C01066,Customer 1066,Customer1066@Example.com,Deutschland,2023-10-18,Small Business
+C01067,Customer 1067,Customer1067@Example.com,Germany,2024-06-10,Consumer
+C01068,Customer 1068,Customer1068@Example.com,France,2024-05-27,Corporate
+C01069,Customer 1069,Customer1069@Example.com,Deutschland,09.07.2022,Consumer
+C01070,Customer 1070,Customer1070@Example.com,Frankreich,03.04.2024,Small Business
+C01071,Customer 1071,Customer1071@Example.com,Deutschland,09.04.2024,Corporate
+C01072,Customer 1072,Customer1072@Example.com,Austria,04.02.2024,Small Business
+C01073,Customer 1073,Customer1073@Example.com,Schweiz,09.09.2022,Consumer
+C01074,Customer 1074,Customer1074@Example.com,DE,11.08.2023,Consumer
+C01075,Customer 1075,Customer1075@Example.com,Netherlands,2022-12-28,Consumer
+C01076,Customer 1076,Customer1076@Example.com,germany ,2024-01-23,Small Business
+C01077,Customer 1077,Customer1077@Example.com,Germany,13.01.2024,Consumer
+C01078,Customer 1078,Customer1078@Example.com,NL,2024-04-21,Corporate
+C01079,Customer 1079,Customer1079@Example.com,DE,27.01.2023,Consumer
+C01080,Customer 1080,Customer1080@Example.com,Schweiz,2022-08-30,Consumer
+C01081,Customer 1081,Customer1081@Example.com,Niederlande,2024-04-26,Corporate
+C01082,Customer 1082,Customer1082@Example.com,NL,01.06.2022,Consumer
+C01083,Customer 1083,Customer1083@Example.com,Germany,2023-02-20,Small Business
+C01084,Customer 1084,Customer1084@Example.com,Deutschland,2022-09-13,Consumer
+C01085,Customer 1085,Customer1085@Example.com,Deutschland,2022-06-12,Corporate
+C01086,Customer 1086,Customer1086@Example.com,Germany,24.08.2022,Consumer
+C01087,Customer 1087,Customer1087@Example.com,Germany,2023-06-27,Consumer
+C01088,Customer 1088,Customer1088@Example.com,germany ,2023-02-14,Corporate
+C01089,Customer 1089,Customer1089@Example.com,Frankreich,2023-07-28,Corporate
+C01090,Customer 1090,Customer1090@Example.com,Germany,06.03.2022,Consumer
+C01091,Customer 1091,Customer1091@Example.com,Österreich,02.08.2022,Consumer
+C01092,Customer 1092,,Austria,2022-06-02,Consumer
+C01093,Customer 1093,Customer1093@Example.com,germany ,23.07.2022,Corporate
+C01094,Customer 1094,Customer1094@Example.com,Netherlands,03.03.2022,Consumer
+C01095,Customer 1095,Customer1095@Example.com,DE,16.05.2023,Consumer
+C01096,Customer 1096,Customer1096@Example.com,Schweiz,24.02.2022,Small Business
+C01097,Customer 1097,Customer1097@Example.com,NL,24.05.2022,Consumer
+C01098,Customer 1098,Customer1098@Example.com,Germany,04.10.2022,Small Business
+C01099,Customer 1099,Customer1099@Example.com,Netherlands,2022-05-02,Consumer
+C01100,Customer 1100,Customer1100@Example.com,Netherlands,2022-06-26,Consumer
+C01101,Customer 1101,Customer1101@Example.com,France,27.01.2023,Consumer
+C01102,Customer 1102,Customer1102@Example.com,germany ,20.09.2022,Consumer
+C01103,Customer 1103,Customer1103@Example.com,Germany,2022-08-05,Corporate
+C01104,Customer 1104,Customer1104@Example.com,Deutschland,2023-12-30,Corporate
+C01105,Customer 1105,Customer1105@Example.com,germany ,2022-11-01,Consumer
+C01106,Customer 1106,Customer1106@Example.com,NL,2024-06-12,Small Business
+C01107,Customer 1107,Customer1107@Example.com,Niederlande,2023-04-15,Consumer
+C01108,Customer 1108,Customer1108@Example.com,Schweiz,06.07.2023,Consumer
+C01109,Customer 1109,Customer1109@Example.com,CH,13.07.2022,Consumer
+C01110,Customer 1110,Customer1110@Example.com,DE,26.10.2023,Consumer
+C01111,Customer 1111,Customer1111@Example.com,France,01.10.2023,Consumer
+C01112,Customer 1112,Customer1112@Example.com,germany ,2022-12-07,Consumer
+C01113,Customer 1113,Customer1113@Example.com,AT,2023-03-04,Consumer
+C01114,Customer 1114,Customer1114@Example.com,Germany,30.03.2022,Consumer
+C01115,Customer 1115,Customer1115@Example.com,Schweiz,2022-09-29,Corporate
+C01116,Customer 1116,Customer1116@Example.com,DE,16.07.2023,Small Business
+C01117,Customer 1117,Customer1117@Example.com,Netherlands,2023-09-11,Consumer
+C01118,Customer 1118,Customer1118@Example.com,Netherlands,2024-02-24,Consumer
+C01119,Customer 1119,Customer1119@Example.com,germany ,23.05.2022,Small Business
+C01120,Customer 1120,Customer1120@Example.com,FR,23.05.2023,Small Business
+C01121,Customer 1121,Customer1121@Example.com,CH,2023-05-30,Consumer
+C01122,Customer 1122,Customer1122@Example.com,NL,24.04.2022,Consumer
+C01123,Customer 1123,Customer1123@Example.com,NL,23.03.2023,Small Business
+C01124,Customer 1124,Customer1124@Example.com,Germany,2023-08-02,Consumer
+C01125,Customer 1125,Customer1125@Example.com,germany ,2022-10-28,Consumer
+C01126,Customer 1126,Customer1126@Example.com,Germany,2022-07-31,Corporate
+C01127,Customer 1127,Customer1127@Example.com,France,2024-03-09,Small Business
+C01128,Customer 1128,Customer1128@Example.com,DE,05.06.2022,Consumer
+C01129,Customer 1129,Customer1129@Example.com,Germany,2024-04-24,Small Business
+C01130,Customer 1130,Customer1130@Example.com,Germany,08.04.2023,Consumer
+C01131,Customer 1131,Customer1131@Example.com,Österreich,15.02.2023,Small Business
+C01132,Customer 1132,Customer1132@Example.com,DE,31.05.2022,Consumer
+C01133,Customer 1133,Customer1133@Example.com,CH,31.10.2022,Small Business
+C01134,Customer 1134,Customer1134@Example.com,Österreich,2023-12-13,Consumer
+C01135,Customer 1135,Customer1135@Example.com,NL,2022-06-05,Consumer
+C01136,Customer 1136,Customer1136@Example.com,Germany,2024-01-11,Consumer
+C01137,Customer 1137,Customer1137@Example.com,germany ,2024-01-05,Consumer
+C01138,Customer 1138,,Schweiz,10.02.2023,Small Business
+C01139,Customer 1139,Customer1139@Example.com,germany ,2022-05-31,Consumer
+C01140,Customer 1140,Customer1140@Example.com,DE,2022-08-18,Corporate
+C01141,Customer 1141,Customer1141@Example.com,germany ,2023-06-25,Consumer
+C01142,Customer 1142,Customer1142@Example.com,germany ,23.09.2022,Consumer
+C01143,Customer 1143,Customer1143@Example.com,CH,15.05.2023,Consumer
+C01144,Customer 1144,Customer1144@Example.com,Schweiz,24.12.2023,Corporate
+C01145,Customer 1145,Customer1145@Example.com,DE,08.09.2023,Consumer
+C01146,Customer 1146,Customer1146@Example.com,FR,2023-01-20,Consumer
+C01147,Customer 1147,Customer1147@Example.com,Deutschland,2024-01-13,Small Business
+C01148,Customer 1148,Customer1148@Example.com,DE,16.03.2022,Consumer
+C01149,Customer 1149,Customer1149@Example.com,Niederlande,19.09.2023,Small Business
+C01150,Customer 1150,Customer1150@Example.com,Deutschland,28.06.2022,Consumer
+C01151,Customer 1151,Customer1151@Example.com,Germany,22.01.2023,Consumer
+C01152,Customer 1152,Customer1152@Example.com,Deutschland,17.12.2023,Consumer
+C01153,Customer 1153,Customer1153@Example.com,DE,2023-02-12,Small Business
+C01154,Customer 1154,Customer1154@Example.com,France,30.10.2022,Corporate
+C01155,Customer 1155,Customer1155@Example.com,Österreich,28.04.2022,Consumer
+C01156,Customer 1156,Customer1156@Example.com,germany ,07.07.2022,Corporate
+C01157,Customer 1157,Customer1157@Example.com,Frankreich,18.04.2022,Small Business
+C01158,Customer 1158,Customer1158@Example.com,DE,2022-10-15,Small Business
+C01159,Customer 1159,Customer1159@Example.com,FR,24.07.2023,Consumer
+C01160,Customer 1160,Customer1160@Example.com,AT,03.12.2022,Consumer
+C01161,Customer 1161,Customer1161@Example.com,germany ,26.02.2023,Consumer
+C01162,Customer 1162,Customer1162@Example.com,NL,08.06.2023,Small Business
+C01163,Customer 1163,Customer1163@Example.com,Deutschland,2023-07-08,Corporate
+C01164,Customer 1164,Customer1164@Example.com,germany ,24.02.2022,Consumer
+C01165,Customer 1165,Customer1165@Example.com,Germany,2024-01-28,Consumer
+C01166,Customer 1166,Customer1166@Example.com,Switzerland,07.05.2024,Consumer
+C01167,Customer 1167,Customer1167@Example.com,Schweiz,21.06.2022,Consumer
+C01168,Customer 1168,Customer1168@Example.com,DE,2022-11-18,Consumer
+C01169,Customer 1169,Customer1169@Example.com,Frankreich,2022-02-13,Small Business
+C01170,Customer 1170,Customer1170@Example.com,germany ,2023-03-17,Consumer
+C01171,Customer 1171,Customer1171@Example.com,Deutschland,15.06.2022,Consumer
+C01172,Customer 1172,Customer1172@Example.com,germany ,2023-10-02,Corporate
+C01173,Customer 1173,Customer1173@Example.com,FR,2022-12-05,Corporate
+C01174,Customer 1174,Customer1174@Example.com,Germany,2023-09-07,Corporate
+C01175,Customer 1175,Customer1175@Example.com,DE,10.12.2022,Small Business
+C01176,Customer 1176,Customer1176@Example.com,Deutschland,27.07.2022,Corporate
+C01177,Customer 1177,Customer1177@Example.com,DE,2022-10-14,Consumer
+C01178,Customer 1178,Customer1178@Example.com,Germany,01.01.2024,Consumer
+C01179,Customer 1179,Customer1179@Example.com,DE,10.01.2023,Small Business
+C01180,Customer 1180,Customer1180@Example.com,AT,12.07.2022,Consumer
+C01181,Customer 1181,Customer1181@Example.com,Deutschland,2022-05-23,Corporate
+C01182,Customer 1182,Customer1182@Example.com,germany ,2024-02-26,Small Business
+C01183,Customer 1183,Customer1183@Example.com,FR,17.07.2023,Corporate
+C01184,Customer 1184,Customer1184@Example.com,Frankreich,29.11.2023,Consumer
+C01185,Customer 1185,Customer1185@Example.com,Niederlande,02.08.2023,Consumer
+C01186,Customer 1186,Customer1186@Example.com,Netherlands,28.12.2022,Corporate
+C01187,Customer 1187,Customer1187@Example.com,DE,04.07.2023,Consumer
+C01188,Customer 1188,Customer1188@Example.com,germany ,31.01.2024,Small Business
+C01189,Customer 1189,Customer1189@Example.com,DE,31.12.2022,Consumer
+C01190,Customer 1190,Customer1190@Example.com,Deutschland,2022-01-02,Small Business
+C01191,Customer 1191,Customer1191@Example.com,Germany,03.02.2024,Consumer
+C01192,Customer 1192,Customer1192@Example.com,CH,28.01.2024,Consumer
+C01193,Customer 1193,Customer1193@Example.com,germany ,2023-09-23,Consumer
+C01194,Customer 1194,Customer1194@Example.com,Switzerland,2023-03-23,Corporate
+C01195,Customer 1195,Customer1195@Example.com,DE,10.09.2023,Consumer
+C01196,Customer 1196,Customer1196@Example.com,Germany,2022-07-31,Consumer
+C01197,Customer 1197,Customer1197@Example.com,Deutschland,2024-01-28,Consumer
+C01198,Customer 1198,Customer1198@Example.com,Germany,2024-05-23,Consumer
+C01199,Customer 1199,Customer1199@Example.com,germany ,2023-12-12,Consumer
+C01200,Customer 1200,Customer1200@Example.com,DE,11.01.2024,Consumer
+C01201,Customer 1201,Customer1201@Example.com,Germany,30.11.2022,Consumer
+C01202,Customer 1202,Customer1202@Example.com,DE,27.08.2023,Consumer
+C01203,Customer 1203,Customer1203@Example.com,DE,30.04.2022,Small Business
+C01204,Customer 1204,Customer1204@Example.com,Deutschland,29.03.2022,Small Business
+C01205,Customer 1205,Customer1205@Example.com,Deutschland,06.09.2023,Consumer
+C01206,Customer 1206,Customer1206@Example.com,DE,03.02.2024,Consumer
+C01207,Customer 1207,Customer1207@Example.com,Niederlande,2023-07-23,Corporate
+C01208,Customer 1208,Customer1208@Example.com,DE,29.04.2024,Consumer
+C01209,Customer 1209,Customer1209@Example.com,CH,2023-12-13,Corporate
+C01210,Customer 1210,Customer1210@Example.com,germany ,09.02.2022,Consumer
+C01211,Customer 1211,Customer1211@Example.com,AT,2024-05-17,Consumer
+C01212,Customer 1212,Customer1212@Example.com,germany ,16.05.2023,Small Business
+C01213,Customer 1213,Customer1213@Example.com,germany ,06.12.2022,Consumer
+C01214,Customer 1214,Customer1214@Example.com,France,2024-06-04,Corporate
+C01215,Customer 1215,Customer1215@Example.com,Niederlande,2022-06-30,Corporate
+C01216,Customer 1216,,Germany,05.01.2022,Consumer
+C01217,Customer 1217,Customer1217@Example.com,FR,2023-09-17,Consumer
+C01218,Customer 1218,Customer1218@Example.com,NL,2023-03-01,Small Business
+C01219,Customer 1219,Customer1219@Example.com,NL,20.12.2022,Consumer
+C01220,Customer 1220,Customer1220@Example.com,Deutschland,27.03.2023,Consumer
+C01221,Customer 1221,Customer1221@Example.com,Switzerland,2023-03-25,Corporate
+C01222,Customer 1222,Customer1222@Example.com,Deutschland,2022-11-27,Consumer
+C01223,Customer 1223,Customer1223@Example.com,France,24.03.2023,Corporate
+C01224,Customer 1224,Customer1224@Example.com,Deutschland,17.02.2024,Corporate
+C01225,Customer 1225,Customer1225@Example.com,Austria,30.08.2022,Corporate
+C01226,Customer 1226,Customer1226@Example.com,CH,26.04.2022,Consumer
+C01227,Customer 1227,Customer1227@Example.com,Germany,2022-11-23,Consumer
+C01228,Customer 1228,Customer1228@Example.com,DE,03.07.2022,Corporate
+C01229,Customer 1229,Customer1229@Example.com,Österreich,29.03.2024,Consumer
+C01230,Customer 1230,Customer1230@Example.com,germany ,2022-06-18,Consumer
+C01231,Customer 1231,Customer1231@Example.com,Österreich,01.05.2024,Small Business
+C01232,Customer 1232,Customer1232@Example.com,AT,2022-08-06,Consumer
+C01233,Customer 1233,Customer1233@Example.com,germany ,29.06.2022,Consumer
+C01234,Customer 1234,Customer1234@Example.com,DE,30.05.2022,Corporate
+C01235,Customer 1235,Customer1235@Example.com,DE,10.08.2022,Consumer
+C01236,Customer 1236,Customer1236@Example.com,germany ,05.06.2024,Consumer
+C01237,Customer 1237,Customer1237@Example.com,Deutschland,2024-01-03,Consumer
+C01238,Customer 1238,Customer1238@Example.com,NL,2022-10-16,Consumer
+C01239,Customer 1239,Customer1239@Example.com,Germany,2023-09-11,Consumer
+C01240,Customer 1240,Customer1240@Example.com,Germany,10.06.2023,Consumer
+C01241,Customer 1241,Customer1241@Example.com,germany ,24.05.2022,Consumer
+C01242,Customer 1242,Customer1242@Example.com,Deutschland,2024-01-18,Small Business
+C01243,Customer 1243,Customer1243@Example.com,Germany,17.11.2022,Consumer
+C01244,Customer 1244,Customer1244@Example.com,DE,20.05.2024,Small Business
+C01245,Customer 1245,Customer1245@Example.com,AT,2023-12-18,Corporate
+C01246,Customer 1246,Customer1246@Example.com,Germany,2023-11-06,Consumer
+C01247,Customer 1247,Customer1247@Example.com,DE,18.05.2023,Consumer
+C01248,Customer 1248,Customer1248@Example.com,Germany,2023-07-10,Small Business
+C01249,Customer 1249,Customer1249@Example.com,germany ,2022-12-15,Small Business
+C01250,Customer 1250,Customer1250@Example.com,Deutschland,05.10.2022,Consumer
+C01251,Customer 1251,Customer1251@Example.com,DE,2022-03-22,Small Business
+C01252,Customer 1252,Customer1252@Example.com,Deutschland,14.04.2022,Small Business
+C01253,Customer 1253,Customer1253@Example.com,Deutschland,2023-11-11,Consumer
+C01254,Customer 1254,Customer1254@Example.com,Netherlands,11.04.2022,Small Business
+C01255,Customer 1255,,Germany,04.06.2024,Consumer
+C01256,Customer 1256,Customer1256@Example.com,germany ,19.01.2023,Consumer
+C01257,Customer 1257,Customer1257@Example.com,DE,16.12.2022,Consumer
+C01258,Customer 1258,Customer1258@Example.com,Niederlande,2022-02-22,Corporate
+C01259,Customer 1259,Customer1259@Example.com,Deutschland,09.04.2022,Consumer
+C01260,Customer 1260,Customer1260@Example.com,Niederlande,2023-09-22,Small Business
+C01261,Customer 1261,Customer1261@Example.com,Netherlands,27.04.2022,Consumer
+C01262,Customer 1262,Customer1262@Example.com,germany ,29.12.2022,Small Business
+C01263,Customer 1263,Customer1263@Example.com,Österreich,06.03.2022,Corporate
+C01264,Customer 1264,Customer1264@Example.com,Deutschland,2023-03-25,Consumer
+C01265,Customer 1265,Customer1265@Example.com,Niederlande,07.03.2022,Consumer
+C01266,Customer 1266,Customer1266@Example.com,Deutschland,2023-02-25,Corporate
+C01267,Customer 1267,Customer1267@Example.com,Frankreich,21.09.2023,Small Business
+C01268,Customer 1268,Customer1268@Example.com,Netherlands,20.09.2022,Corporate
+C01269,Customer 1269,Customer1269@Example.com,AT,2022-01-31,Small Business
+C01270,Customer 1270,Customer1270@Example.com,Germany,23.04.2022,Corporate
+C01271,Customer 1271,Customer1271@Example.com,NL,26.11.2023,Consumer
+C01272,Customer 1272,Customer1272@Example.com,FR,26.10.2023,Small Business
+C01273,Customer 1273,Customer1273@Example.com,FR,24.10.2022,Small Business
+C01274,Customer 1274,Customer1274@Example.com,AT,2023-08-30,Consumer
+C01275,Customer 1275,Customer1275@Example.com,Germany,2022-08-14,Small Business
+C01276,Customer 1276,Customer1276@Example.com,DE,2023-07-09,Small Business
+C01277,Customer 1277,Customer1277@Example.com,NL,2023-07-03,Consumer
+C01278,Customer 1278,Customer1278@Example.com,germany ,22.07.2023,Consumer
+C01279,Customer 1279,Customer1279@Example.com,Deutschland,04.06.2023,Consumer
+C01280,Customer 1280,Customer1280@Example.com,Deutschland,2023-11-30,Small Business
+C01281,Customer 1281,Customer1281@Example.com,germany ,26.03.2023,Consumer
+C01282,Customer 1282,Customer1282@Example.com,DE,12.09.2022,Consumer
+C01283,Customer 1283,Customer1283@Example.com,Schweiz,2023-02-11,Small Business
+C01284,Customer 1284,Customer1284@Example.com,Germany,27.06.2022,Consumer
+C01285,Customer 1285,Customer1285@Example.com,Frankreich,11.02.2022,Consumer
+C01286,Customer 1286,Customer1286@Example.com,NL,28.03.2023,Corporate
+C01287,Customer 1287,Customer1287@Example.com,Germany,10.05.2024,Consumer
+C01288,Customer 1288,Customer1288@Example.com,DE,2022-12-11,Consumer
+C01289,Customer 1289,Customer1289@Example.com,Deutschland,2023-02-02,Consumer
+C01290,Customer 1290,Customer1290@Example.com,germany ,19.07.2023,Corporate
+C01291,Customer 1291,Customer1291@Example.com,Austria,2022-10-22,Consumer
+C01292,Customer 1292,Customer1292@Example.com,Österreich,2023-06-11,Consumer
+C01293,Customer 1293,Customer1293@Example.com,CH,11.06.2024,Consumer
+C01294,Customer 1294,Customer1294@Example.com,Niederlande,2022-03-02,Consumer
+C01295,Customer 1295,Customer1295@Example.com,Germany,05.02.2022,Consumer
+C01296,Customer 1296,Customer1296@Example.com,DE,2024-05-22,Consumer
+C01297,Customer 1297,Customer1297@Example.com,Niederlande,16.04.2024,Consumer
+C01298,Customer 1298,Customer1298@Example.com,Germany,2023-10-23,Consumer
+C01299,Customer 1299,Customer1299@Example.com,CH,07.04.2024,Small Business
+C01300,Customer 1300,Customer1300@Example.com,Deutschland,2022-04-17,Corporate
+C01301,Customer 1301,Customer1301@Example.com,Netherlands,2023-05-10,Consumer
+C01302,Customer 1302,Customer1302@Example.com,DE,2023-02-19,Consumer
+C01303,Customer 1303,Customer1303@Example.com,Austria,15.12.2023,Corporate
+C01304,Customer 1304,Customer1304@Example.com,Deutschland,2022-10-04,Consumer
+C01305,Customer 1305,Customer1305@Example.com,germany ,22.09.2023,Corporate
+C01306,Customer 1306,Customer1306@Example.com,Austria,26.12.2022,Consumer
+C01307,Customer 1307,Customer1307@Example.com,germany ,2023-08-02,Consumer
+C01308,Customer 1308,Customer1308@Example.com,Deutschland,28.06.2022,Corporate
+C01309,Customer 1309,Customer1309@Example.com,germany ,28.08.2023,Consumer
+C01310,Customer 1310,Customer1310@Example.com,Austria,2022-10-07,Consumer
+C01311,Customer 1311,Customer1311@Example.com,Österreich,2023-07-19,Corporate
+C01312,Customer 1312,Customer1312@Example.com,Deutschland,04.02.2024,Corporate
+C01313,Customer 1313,Customer1313@Example.com,CH,31.12.2022,Consumer
+C01314,Customer 1314,Customer1314@Example.com,Netherlands,2023-06-23,Consumer
+C01315,Customer 1315,Customer1315@Example.com,CH,2022-06-30,Corporate
+C01316,Customer 1316,Customer1316@Example.com,Deutschland,2022-01-02,Consumer
+C01317,Customer 1317,Customer1317@Example.com,Switzerland,2024-06-01,Consumer
+C01318,Customer 1318,Customer1318@Example.com,France,2023-03-12,Consumer
+C01319,Customer 1319,Customer1319@Example.com,Deutschland,30.06.2023,Consumer
+C01320,Customer 1320,Customer1320@Example.com,Deutschland,03.03.2022,Consumer
+C01321,Customer 1321,Customer1321@Example.com,Germany,24.06.2022,Corporate
+C01322,Customer 1322,Customer1322@Example.com,DE,2023-08-28,Consumer
+C01323,Customer 1323,Customer1323@Example.com,DE,2022-08-03,Small Business
+C01324,Customer 1324,Customer1324@Example.com,Niederlande,2022-01-10,Consumer
+C01325,Customer 1325,Customer1325@Example.com,Netherlands,07.04.2022,Small Business
+C01326,Customer 1326,Customer1326@Example.com,AT,2023-09-23,Small Business
+C01327,Customer 1327,Customer1327@Example.com,germany ,2023-01-23,Consumer
+C01328,Customer 1328,Customer1328@Example.com,Schweiz,2022-03-04,Consumer
+C01329,Customer 1329,Customer1329@Example.com,Germany,07.04.2023,Consumer
+C01330,Customer 1330,Customer1330@Example.com,Austria,20.11.2022,Corporate
+C01331,Customer 1331,Customer1331@Example.com,DE,31.03.2023,Corporate
+C01332,Customer 1332,Customer1332@Example.com,Germany,31.01.2023,Consumer
+C01333,Customer 1333,Customer1333@Example.com,Deutschland,2022-01-05,Corporate
+C01334,Customer 1334,Customer1334@Example.com,Deutschland,26.08.2023,Corporate
+C01335,Customer 1335,Customer1335@Example.com,DE,2023-08-08,Consumer
+C01336,Customer 1336,Customer1336@Example.com,NL,2024-05-04,Corporate
+C01337,Customer 1337,Customer1337@Example.com,Niederlande,2022-12-07,Small Business
+C01338,Customer 1338,Customer1338@Example.com,Niederlande,13.06.2023,Consumer
+C01339,Customer 1339,Customer1339@Example.com,germany ,2022-04-08,Corporate
+C01340,Customer 1340,Customer1340@Example.com,Deutschland,2023-03-12,Consumer
+C01341,Customer 1341,Customer1341@Example.com,Austria,2022-10-20,Corporate
+C01342,Customer 1342,Customer1342@Example.com,Netherlands,30.05.2023,Consumer
+C01343,Customer 1343,Customer1343@Example.com,Deutschland,17.07.2023,Small Business
+C01344,Customer 1344,Customer1344@Example.com,germany ,16.12.2023,Corporate
+C01345,Customer 1345,Customer1345@Example.com,FR,25.12.2023,Consumer
+C01346,Customer 1346,Customer1346@Example.com,CH,2024-04-16,Small Business
+C01347,Customer 1347,Customer1347@Example.com,Niederlande,24.11.2023,Small Business
+C01348,Customer 1348,,AT,2024-02-03,Corporate
+C01349,Customer 1349,Customer1349@Example.com,CH,13.09.2023,Corporate
+C01350,Customer 1350,Customer1350@Example.com,Germany,2023-08-16,Consumer
+C01351,Customer 1351,Customer1351@Example.com,AT,18.11.2023,Corporate
+C01352,Customer 1352,Customer1352@Example.com,germany ,25.04.2022,Corporate
+C01353,Customer 1353,Customer1353@Example.com,DE,05.09.2022,Corporate
+C01354,Customer 1354,Customer1354@Example.com,Schweiz,22.05.2022,Corporate
+C01355,Customer 1355,Customer1355@Example.com,DE,2024-01-20,Consumer
+C01356,Customer 1356,Customer1356@Example.com,NL,2022-09-30,Small Business
+C01357,Customer 1357,Customer1357@Example.com,Germany,21.04.2022,Consumer
+C01358,Customer 1358,Customer1358@Example.com,germany ,2023-05-22,Small Business
+C01359,Customer 1359,Customer1359@Example.com,Deutschland,09.03.2023,Small Business
+C01360,Customer 1360,Customer1360@Example.com,CH,2023-04-20,Consumer
+C01361,Customer 1361,Customer1361@Example.com,Switzerland,2022-05-25,Small Business
+C01362,Customer 1362,Customer1362@Example.com,DE,28.01.2024,Consumer
+C01363,Customer 1363,Customer1363@Example.com,Germany,2022-09-12,Corporate
+C01364,Customer 1364,Customer1364@Example.com,germany ,31.08.2023,Consumer
+C01365,Customer 1365,Customer1365@Example.com,DE,2022-04-22,Consumer
+C01366,Customer 1366,Customer1366@Example.com,Deutschland,13.01.2024,Corporate
+C01367,Customer 1367,Customer1367@Example.com,germany ,2023-07-07,Small Business
+C01368,Customer 1368,Customer1368@Example.com,NL,2022-01-13,Consumer
+C01369,Customer 1369,Customer1369@Example.com,germany ,2023-04-04,Consumer
+C01370,Customer 1370,Customer1370@Example.com,Austria,2023-09-12,Consumer
+C01371,Customer 1371,Customer1371@Example.com,germany ,25.02.2022,Consumer
+C01372,Customer 1372,Customer1372@Example.com,germany ,05.12.2023,Consumer
+C01373,Customer 1373,Customer1373@Example.com,Switzerland,2024-05-30,Corporate
+C01374,Customer 1374,Customer1374@Example.com,germany ,2023-05-15,Small Business
+C01375,Customer 1375,Customer1375@Example.com,Switzerland,2023-08-07,Corporate
+C01376,Customer 1376,Customer1376@Example.com,AT,2023-07-07,Corporate
+C01377,Customer 1377,Customer1377@Example.com,Germany,2023-06-01,Small Business
+C01378,Customer 1378,Customer1378@Example.com,Deutschland,25.01.2023,Consumer
+C01379,Customer 1379,Customer1379@Example.com,DE,06.02.2022,Small Business
+C01380,Customer 1380,Customer1380@Example.com,DE,2023-07-05,Consumer
+C01381,Customer 1381,Customer1381@Example.com,Netherlands,01.06.2022,Consumer
+C01382,Customer 1382,Customer1382@Example.com,AT,2023-06-20,Small Business
+C01383,Customer 1383,Customer1383@Example.com,Deutschland,17.04.2023,Small Business
+C01384,Customer 1384,Customer1384@Example.com,germany ,21.05.2022,Corporate
+C01385,Customer 1385,Customer1385@Example.com,Niederlande,30.04.2022,Corporate
+C01386,Customer 1386,Customer1386@Example.com,DE,25.06.2022,Small Business
+C01387,Customer 1387,Customer1387@Example.com,germany ,2023-09-06,Small Business
+C01388,Customer 1388,Customer1388@Example.com,DE,13.02.2023,Consumer
+C01389,Customer 1389,Customer1389@Example.com,Niederlande,2022-07-28,Consumer
+C01390,Customer 1390,Customer1390@Example.com,Austria,28.05.2024,Consumer
+C01391,Customer 1391,Customer1391@Example.com,Germany,2024-04-25,Consumer
+C01392,Customer 1392,Customer1392@Example.com,DE,10.08.2022,Consumer
+C01393,Customer 1393,Customer1393@Example.com,Germany,2022-03-20,Consumer
+C01394,Customer 1394,Customer1394@Example.com,CH,02.10.2022,Consumer
+C01395,Customer 1395,Customer1395@Example.com,germany ,2023-01-22,Consumer
+C01396,Customer 1396,Customer1396@Example.com,FR,2022-02-07,Consumer
+C01397,Customer 1397,Customer1397@Example.com,France,2024-01-05,Consumer
+C01398,Customer 1398,Customer1398@Example.com,Schweiz,18.04.2022,Consumer
+C01399,Customer 1399,Customer1399@Example.com,Deutschland,03.01.2022,Consumer
+C01400,Customer 1400,Customer1400@Example.com,NL,30.07.2023,Small Business
+C01401,Customer 1401,Customer1401@Example.com,germany ,20.02.2023,Small Business
+C01402,Customer 1402,Customer1402@Example.com,CH,2023-12-06,Consumer
+C01403,Customer 1403,Customer1403@Example.com,FR,2024-04-06,Consumer
+C01404,Customer 1404,Customer1404@Example.com,Schweiz,29.07.2023,Small Business
+C01405,Customer 1405,Customer1405@Example.com,germany ,2023-07-20,Consumer
+C01406,Customer 1406,Customer1406@Example.com,FR,02.07.2022,Consumer
+C01407,Customer 1407,Customer1407@Example.com,France,2024-06-16,Consumer
+C01408,Customer 1408,Customer1408@Example.com,Germany,2023-07-01,Small Business
+C01409,Customer 1409,Customer1409@Example.com,Frankreich,2024-01-12,Corporate
+C01410,Customer 1410,Customer1410@Example.com,Deutschland,2022-12-22,Consumer
+C01411,Customer 1411,Customer1411@Example.com,Schweiz,02.02.2023,Consumer
+C01412,Customer 1412,Customer1412@Example.com,NL,2023-05-28,Small Business
+C01413,Customer 1413,Customer1413@Example.com,Germany,04.01.2024,Small Business
+C01414,Customer 1414,Customer1414@Example.com,DE,06.11.2022,Corporate
+C01415,Customer 1415,Customer1415@Example.com,Austria,2022-09-09,Small Business
+C01416,Customer 1416,Customer1416@Example.com,Germany,15.09.2022,Consumer
+C01417,Customer 1417,Customer1417@Example.com,Niederlande,2023-11-20,Corporate
+C01418,Customer 1418,Customer1418@Example.com,Schweiz,2022-09-02,Consumer
+C01419,Customer 1419,Customer1419@Example.com,germany ,05.02.2024,Consumer
+C01420,Customer 1420,Customer1420@Example.com,Deutschland,2023-07-08,Corporate
+C01421,Customer 1421,Customer1421@Example.com,Frankreich,06.09.2023,Consumer
+C01422,Customer 1422,Customer1422@Example.com,DE,27.10.2022,Consumer
+C01423,Customer 1423,Customer1423@Example.com,Germany,02.05.2022,Small Business
+C01424,Customer 1424,Customer1424@Example.com,germany ,2024-01-11,Consumer
+C01425,Customer 1425,,NL,18.10.2023,Consumer
+C01426,Customer 1426,Customer1426@Example.com,Österreich,2022-04-23,Consumer
+C01427,Customer 1427,Customer1427@Example.com,Germany,08.01.2022,Consumer
+C01428,Customer 1428,Customer1428@Example.com,germany ,2023-01-24,Consumer
+C01429,Customer 1429,Customer1429@Example.com,NL,2024-01-12,Small Business
+C01430,Customer 1430,Customer1430@Example.com,Germany,30.01.2023,Consumer
+C01431,Customer 1431,Customer1431@Example.com,germany ,2022-03-02,Consumer
+C01432,Customer 1432,Customer1432@Example.com,Switzerland,01.05.2022,Consumer
+C01433,Customer 1433,Customer1433@Example.com,germany ,25.01.2022,Small Business
+C01434,Customer 1434,Customer1434@Example.com,AT,2022-11-17,Consumer
+C01435,Customer 1435,Customer1435@Example.com,DE,14.11.2023,Corporate
+C01436,Customer 1436,Customer1436@Example.com,Österreich,2022-10-25,Consumer
+C01437,Customer 1437,Customer1437@Example.com,AT,2022-04-23,Small Business
+C01438,Customer 1438,Customer1438@Example.com,CH,2022-04-12,Consumer
+C01439,Customer 1439,Customer1439@Example.com,Germany,26.08.2022,Corporate
+C01440,Customer 1440,Customer1440@Example.com,DE,14.03.2023,Small Business
+C01441,Customer 1441,Customer1441@Example.com,Germany,06.05.2024,Consumer
+C01442,Customer 1442,Customer1442@Example.com,Österreich,2023-08-11,Consumer
+C01443,Customer 1443,Customer1443@Example.com,DE,17.02.2023,Corporate
+C01444,Customer 1444,Customer1444@Example.com,NL,2024-05-27,Consumer
+C01445,Customer 1445,Customer1445@Example.com,Deutschland,2023-03-24,Consumer
+C01446,Customer 1446,Customer1446@Example.com,Germany,18.05.2023,Consumer
+C01447,Customer 1447,Customer1447@Example.com,Schweiz,11.06.2024,Small Business
+C01448,Customer 1448,Customer1448@Example.com,germany ,2024-04-09,Consumer
+C01449,Customer 1449,Customer1449@Example.com,germany ,2024-02-29,Corporate
+C01450,Customer 1450,Customer1450@Example.com,Germany,31.01.2022,Corporate
+C01451,Customer 1451,Customer1451@Example.com,DE,01.02.2023,Corporate
+C01452,Customer 1452,Customer1452@Example.com,Germany,06.10.2023,Small Business
+C01453,Customer 1453,Customer1453@Example.com,NL,20.05.2023,Small Business
+C01454,Customer 1454,Customer1454@Example.com,DE,2022-12-31,Small Business
+C01455,Customer 1455,Customer1455@Example.com,Österreich,22.01.2022,Small Business
+C01456,Customer 1456,Customer1456@Example.com,germany ,2024-05-22,Consumer
+C01457,Customer 1457,Customer1457@Example.com,germany ,26.01.2023,Consumer
+C01458,Customer 1458,Customer1458@Example.com,Schweiz,2024-04-18,Small Business
+C01459,Customer 1459,Customer1459@Example.com,DE,2022-03-07,Small Business
+C01460,Customer 1460,Customer1460@Example.com,Germany,2023-09-07,Small Business
+C01461,Customer 1461,Customer1461@Example.com,Germany,16.05.2022,Corporate
+C01462,Customer 1462,Customer1462@Example.com,Deutschland,2023-11-08,Consumer
+C01463,Customer 1463,Customer1463@Example.com,DE,2024-05-28,Consumer
+C01464,Customer 1464,Customer1464@Example.com,germany ,12.05.2023,Consumer
+C01465,Customer 1465,Customer1465@Example.com,DE,06.06.2024,Corporate
+C01466,Customer 1466,Customer1466@Example.com,Österreich,2023-09-24,Consumer
+C01467,Customer 1467,Customer1467@Example.com,Niederlande,25.04.2023,Corporate
+C01468,Customer 1468,Customer1468@Example.com,Niederlande,30.07.2023,Consumer
+C01469,Customer 1469,Customer1469@Example.com,DE,2023-08-10,Consumer
+C01470,Customer 1470,Customer1470@Example.com,DE,15.02.2024,Consumer
+C01471,Customer 1471,Customer1471@Example.com,Österreich,20.11.2023,Small Business
+C01472,Customer 1472,Customer1472@Example.com,germany ,2023-05-15,Consumer
+C01473,Customer 1473,Customer1473@Example.com,FR,2022-11-01,Corporate
+C01474,Customer 1474,Customer1474@Example.com,Germany,2022-02-14,Small Business
+C01475,Customer 1475,Customer1475@Example.com,germany ,07.07.2022,Corporate
+C01476,Customer 1476,Customer1476@Example.com,germany ,2022-02-27,Consumer
+C01477,Customer 1477,Customer1477@Example.com,France,2023-09-19,Consumer
+C01478,Customer 1478,Customer1478@Example.com,Deutschland,18.05.2024,Small Business
+C01479,Customer 1479,Customer1479@Example.com,Germany,2022-12-19,Consumer
+C01480,Customer 1480,Customer1480@Example.com,Switzerland,26.01.2024,Consumer
+C01481,Customer 1481,Customer1481@Example.com,Netherlands,2022-12-29,Consumer
+C01482,Customer 1482,Customer1482@Example.com,AT,2024-02-13,Consumer
+C01483,Customer 1483,Customer1483@Example.com,Switzerland,2022-10-19,Small Business
+C01484,Customer 1484,Customer1484@Example.com,Germany,08.05.2023,Consumer
+C01485,Customer 1485,Customer1485@Example.com,AT,2022-12-09,Consumer
+C01486,Customer 1486,Customer1486@Example.com,germany ,2024-04-09,Consumer
+C01487,Customer 1487,Customer1487@Example.com,germany ,2022-05-16,Corporate
+C01488,Customer 1488,Customer1488@Example.com,germany ,21.08.2023,Consumer
+C01489,Customer 1489,Customer1489@Example.com,AT,04.12.2022,Consumer
+C01490,Customer 1490,Customer1490@Example.com,Germany,2024-05-24,Corporate
+C01491,Customer 1491,Customer1491@Example.com,germany ,19.10.2023,Consumer
+C01492,Customer 1492,Customer1492@Example.com,germany ,2023-10-17,Consumer
+C01493,Customer 1493,Customer1493@Example.com,germany ,2024-04-05,Consumer
+C01494,Customer 1494,Customer1494@Example.com,Netherlands,2024-04-17,Corporate
+C01495,Customer 1495,Customer1495@Example.com,Österreich,2022-02-05,Consumer
+C01496,Customer 1496,Customer1496@Example.com,Netherlands,01.03.2022,Consumer
+C01497,Customer 1497,Customer1497@Example.com,Österreich,18.02.2022,Corporate
+C01498,Customer 1498,Customer1498@Example.com,Deutschland,07.12.2022,Consumer
+C01499,Customer 1499,Customer1499@Example.com,DE,2022-02-05,Corporate
+C01500,Customer 1500,Customer1500@Example.com,Schweiz,04.03.2024,Small Business
+C00092,Customer 92,Customer92@Example.com,Schweiz,11.09.2022,Corporate
+C00076,Customer 76,Customer76@Example.com,DE,2023-11-24,Corporate
+C01265,Customer 1265,Customer1265@Example.com,Niederlande,07.03.2022,Corporate
+C00331,Customer 331,Customer331@Example.com,Germany,27.01.2023,Corporate
+C01350,Customer 1350,Customer1350@Example.com,Germany,2023-08-16,Corporate
+C00775,Customer 775,Customer775@Example.com,Österreich,01.01.2024,Corporate
+C01039,Customer 1039,Customer1039@Example.com,Austria,2023-03-21,Corporate
+C01286,Customer 1286,Customer1286@Example.com,NL,28.03.2023,Corporate
+C01166,Customer 1166,Customer1166@Example.com,Switzerland,07.05.2024,Corporate
+C00336,Customer 336,Customer336@Example.com,AT,12.11.2023,Corporate
+C00686,Customer 686,Customer686@Example.com,Deutschland,29.01.2023,Corporate
+C00182,Customer 182,Customer182@Example.com,Schweiz,2023-01-01,Corporate
+C01221,Customer 1221,Customer1221@Example.com,Switzerland,2023-03-25,Corporate
+C00102,Customer 102,Customer102@Example.com,Germany,2023-09-03,Corporate
+C00693,Customer 693,Customer693@Example.com,germany ,2022-08-31,Corporate

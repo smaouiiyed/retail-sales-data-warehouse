@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "bar_rule",
+  "position": {
+    "x": 20,
+    "y": 195,
+    "width": 610,
+    "height": 505,
+    "z": 5000,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "barChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "rule"
+                }
+              },
+              "queryRef": "vw_dq_summary.rule",
+              "nativeQueryRef": "rule"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "Issue Count"
+                }
+              },
+              "queryRef": "vw_dq_summary.Issue Count",
+              "nativeQueryRef": "Issue Count"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_dq_summary"
+                  }
+                },
+                "Property": "Issue Count"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rejected rows by rule'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

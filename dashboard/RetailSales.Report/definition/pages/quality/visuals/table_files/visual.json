@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "table_files",
+  "position": {
+    "x": 650,
+    "y": 195,
+    "width": 610,
+    "height": 505,
+    "z": 6000,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "source_file"
+                }
+              },
+              "queryRef": "vw_dq_summary.source_file",
+              "nativeQueryRef": "source_file"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "Rows Read"
+                }
+              },
+              "queryRef": "vw_dq_summary.Rows Read",
+              "nativeQueryRef": "Rows Read"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "Rows Loaded"
+                }
+              },
+              "queryRef": "vw_dq_summary.Rows Loaded",
+              "nativeQueryRef": "Rows Loaded"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "Rows Rejected"
+                }
+              },
+              "queryRef": "vw_dq_summary.Rows Rejected",
+              "nativeQueryRef": "Rows Rejected"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_dq_summary"
+                    }
+                  },
+                  "Property": "Rejection Rate"
+                }
+              },
+              "queryRef": "vw_dq_summary.Rejection Rate",
+              "nativeQueryRef": "Rejection Rate"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reconciliation by file'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

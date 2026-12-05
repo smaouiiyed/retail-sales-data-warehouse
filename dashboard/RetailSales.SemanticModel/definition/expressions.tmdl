@@ -1,0 +1,3 @@
+expression DataFolder = "C:\Users\MSI\Downloads\retail_dw_project\retail_dw\exports\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+	annotation PBI_ResultType = Text

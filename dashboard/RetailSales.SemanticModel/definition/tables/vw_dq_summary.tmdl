@@ -1,0 +1,67 @@
+table vw_dq_summary
+
+	measure 'Issue Count' = VAR n = SUM(vw_dq_summary[issues]) RETURN IF(n = 0, BLANK(), n)
+		formatString: #,0
+
+	measure 'Rows Read' = SUMX(VALUES(vw_dq_summary[run_id]), CALCULATE(MAX(vw_dq_summary[rows_read])))
+		formatString: #,0
+
+	measure 'Rows Loaded' = SUMX(VALUES(vw_dq_summary[run_id]), CALCULATE(MAX(vw_dq_summary[rows_loaded])))
+		formatString: #,0
+
+	measure 'Rows Rejected' = SUMX(VALUES(vw_dq_summary[run_id]), CALCULATE(MAX(vw_dq_summary[rows_rejected])))
+		formatString: #,0
+
+	measure 'Rejection Rate' = DIVIDE([Rows Rejected], [Rows Read])
+		formatString: 0.0%
+
+	column run_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: run_id
+
+	column source_file
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_file
+
+	column rows_read
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_read
+
+	column rows_loaded
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_loaded
+
+	column rows_rejected
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_rejected
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column rule
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rule
+
+	column issues
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: issues
+
+
+	partition vw_dq_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "vw_dq_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"run_id", Int64.Type}, {"source_file", type text}, {"rows_read", Int64.Type}, {"rows_loaded", Int64.Type}, {"rows_rejected", Int64.Type}, {"status", type text}, {"rule", type text}, {"issues", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,6 +1,6 @@
--- Reporting layer: Tableau connects to these views, not to the raw tables.
+-- Reporting layer: Power BI connects to these views, not to the raw tables.
 
--- One wide, denormalised table = easiest source for Tableau
+-- One wide, denormalised table = easiest source for Power BI
 CREATE VIEW IF NOT EXISTS vw_sales_mart AS
 SELECT f.order_id, f.line_no,
        d.full_date AS order_date, d.year, d.quarter, d.month, d.month_name, d.weekday_name, d.is_weekend,

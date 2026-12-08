@@ -110,6 +110,15 @@ def fmt_money(v):
     return f"{v:,.2f}"
 
 
+@st.cache_resource(show_spinner="First start: building the warehouse from raw/*.csv ...")
+def ensure_warehouse():
+    """Build warehouse.db on first start (it is not in Git), once per server process."""
+    if not warehouse_exists() and any(RAW_DIR.glob("sales_*.csv")):
+        db = pipeline.run(DB_URL, raw_dir=str(RAW_DIR))
+        db.close()
+    return True
+
+
 def need_warehouse():
     if not warehouse_exists():
         st.info("The warehouse has not been built yet. Go to **Pipeline** and click **Build warehouse**.")
@@ -433,6 +442,8 @@ PAGES = {
     "SQL Explorer": page_sql,
     "Data & Export": page_data,
 }
+
+ensure_warehouse()
 
 with st.sidebar:
     st.header("📊 Retail Sales DWH")

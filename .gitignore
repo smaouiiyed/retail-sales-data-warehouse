@@ -17,3 +17,6 @@ Thumbs.db
 # Power BI local files
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+# App temp uploads
+.upload_*

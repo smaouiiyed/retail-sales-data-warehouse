@@ -35,7 +35,19 @@ raw/*.csv  ->  etl/transform.py (clean, validate)  ->  stg_sales  ->  fact_sales
 - **Dimensions use SCD type 1** (overwrite). Keeping history (SCD type 2) would be a natural next step.
 - **The dashboard reads from views,** not from raw tables, so business logic lives in one place.
 
-## How to run
+## Run it as an application
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py                         # opens http://localhost:8501
+```
+The app (`app.py`) runs the whole project from one web UI:
+- **Pipeline:** regenerate the raw data, rebuild the warehouse, upload a new sales CSV and load it incrementally, see the ETL run log
+- **Sales Overview / Customers & Channels / Data Quality:** the Power BI pages rebuilt with interactive filters
+- **SQL Explorer:** run the queries in `sql/04_analysis_queries.sql` or your own (the database is opened read-only)
+- **Data & Export:** browse every table and view, download CSVs, export the Power BI marts
+
+## How to run (command line)
 ```bash
 pip install pandas numpy sqlalchemy          # sqlalchemy optional: the code falls back to sqlite3
 python 01_generate_raw_data.py               # creates the messy files in raw/
